@@ -44,3 +44,47 @@ print("Blacklistées ET actives:", resultat["blacklist"]["intersection"])
 print("Blacklistées inactives :", resultat["blacklist"]["blacklist_seulement"])
 print("Force brute            :", resultat["force_brute"])
 print("Sans attaque           :", resultat["sans_attaque"])
+
+# test du module 4
+from src.regles import (
+    apply_security_rules,
+    regle_ip_blacklistee,
+    regle_niveau_grave,
+    regle_mot_suspect,
+    regle_log_corrompu,
+)
+from src.audit import audit_contexte, exporter_rapport_audit
+
+
+def demo_module4(fichiers_logs):
+    """Démo du module 4 dans une fonction : locals() != globals() ici."""
+    print("\n Début du test du Module 4")
+
+    # les règles sont passées comme des objets (*args), la config via **kwargs
+    alertes = apply_security_rules(
+        regle_ip_blacklistee,
+        regle_niveau_grave,
+        regle_mot_suspect,
+        regle_log_corrompu,
+        logs=module_1(fichiers_logs),  # générateur : une seule passe
+        niveaux_graves=("ERROR", "CRITICAL"),
+        mots_suspects=("non autorisé", "suspect"),
+    )
+
+    for nom_regle, liste in alertes.items():
+        print(f"\n[{nom_regle}] {len(liste)} alerte(s)")
+        for alerte in liste:
+            print("   -", alerte)
+
+    # audit des variables chargées en mémoire (globals() / locals())
+    rapport = audit_contexte(locals(), globals())
+    chemin = exporter_rapport_audit(rapport)
+    print(f"\nAudit : {rapport['nb_globales']} globales, {rapport['nb_locales']} locales "
+          f"({', '.join(rapport['locales'])})")
+    print(f"Fonctions globales : "
+          f"{rapport['fonctions_globales']}")
+    print(f"Rapport d'audit exporté dans {chemin}")
+    return alertes
+
+
+demo_module4(fichiers)
