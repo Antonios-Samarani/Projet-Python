@@ -1,52 +1,18 @@
+"""Point d'entrée du projet : menu pour lancer chaque module du pipeline.
+
+Lancement : python main.py
+"""
+
+from pathlib import Path
+
 from src.ingestion import module_1
-from src.aggregation import module3
-import src.ingestion as i
-filepaths = ["exemple.txt"]
-
-print(list(module_1(filepaths)))
-
-from src.ingestion import module_1  # Code du Module 1
 from src.pipeline import (
     nettoyer_flux,
     filtrer_par_severite,
     normaliser_flux,
-    analyser_et_router_log
+    analyser_et_router_log,
 )
-
-LOG_FILE = "exemple.txt"
-
-print(" Début du test du Module 2")
-
-flux_ingere = module_1([LOG_FILE])
-
-flux_propre = nettoyer_flux(flux_ingere)
-
-flux_normalise = normaliser_flux(flux_propre)
-
-count = 0
-for log in flux_normalise:
-    count += 1
-    print(f"\n--- Log #{count} ---")
-    print("Dictionnaire normalisé :", log)
-    
-    analyse = analyser_et_router_log(log)
-    print("Résultat match-case     :", analyse)
-
-print(f"\n Test terminé ! Total de logs valides traités : {count}")
-
-# test du module 3
-fichiers = ["data/sample_logs.log"]
-resultat = module3(normaliser_flux(nettoyer_flux(module_1(fichiers))))
-print("IP en erreur           :", resultat["ips_erreur"])
-print("Logs par niveau        :", resultat["par_niveau"])
-print("Logs par utilisateur   :", resultat["par_utilisateur"])
-print("Blacklistées ET actives:", resultat["blacklist"]["intersection"])
-print("Blacklistées inactives :", resultat["blacklist"]["blacklist_seulement"])
-print("Force brute            :", resultat["force_brute"])
-print("Sans attaque           :", resultat["sans_attaque"])
-
-# test du module 4
-from src.aggregation import BLACKLIST
+from src.aggregation import BLACKLIST, module3
 from src.regles import (
     apply_security_rules,
     construire_blacklist,
@@ -59,14 +25,97 @@ from src.regles import (
 )
 from src.audit import audit_contexte, exporter_rapport_audit
 
+FICHIER_PAR_DEFAUT = "data/sample_logs.log"
 
-def demo_module4(fichiers_logs, resultat_m3):
+
+def titre(texte: str) -> None:
+    """Affiche un titre de section."""
+    print("\n" + "=" * 60)
+    print(f" {texte}")
+    print("=" * 60)
+
+
+# --------------------------------------------------------------------------
+# Module 1 : ingestion
+# --------------------------------------------------------------------------
+
+def demo_module1(fichiers_logs: list[str]) -> None:
+    titre("MODULE 1 - Ingestion & générateurs")
+    count = 0
+    for log in module_1(fichiers_logs):  # générateur : une ligne à la fois
+        count += 1
+        print(f"#{count:<3}", log)
+    print(f"\n{count} ligne(s) lue(s) avec yield / yield from")
+
+
+# --------------------------------------------------------------------------
+# Module 2 : pipeline fonctionnel
+# --------------------------------------------------------------------------
+
+def demo_module2(fichiers_logs: list[str]) -> None:
+    titre("MODULE 2 - Pipeline filter / map / match-case")
+
+    flux_ingere = module_1(fichiers_logs)
+    flux_propre = nettoyer_flux(flux_ingere)       # filter + lambda
+    flux_normalise = normaliser_flux(flux_propre)  # map
+
+    count = 0
+    for log in flux_normalise:
+        count += 1
+        print(f"\n--- Log #{count} ---")
+        print("Dictionnaire normalisé :", log)
+        print("Résultat match-case     :", analyser_et_router_log(log))
+
+    print(f"\n Total de logs valides traités : {count}")
+
+    # Filtrage par sévérité (filter + lambda avec un prédicat paramétré)
+    graves = list(filtrer_par_severite(nettoyer_flux(module_1(fichiers_logs))))
+    print(f" Dont ERROR / CRITICAL : {len(graves)}")
+
+    # match-case sur les autres formats : tuple de connexion et chaîne brute
+    print("\nRoutage d'autres formats :")
+    print(" ", analyser_et_router_log(("10.0.0.1", 22, "SSH")))
+    print(" ", analyser_et_router_log("ligne de texte brute"))
+
+
+# --------------------------------------------------------------------------
+# Module 3 : agrégation
+# --------------------------------------------------------------------------
+
+def calculer_module3(fichiers_logs: list[str]) -> dict:
+    """Lance le module 3 sur les logs nettoyés et normalisés par le module 2."""
+    return module3(normaliser_flux(nettoyer_flux(module_1(fichiers_logs))))
+
+
+def demo_module3(fichiers_logs: list[str]) -> dict:
+    titre("MODULE 3 - Agrégation (set, defaultdict, force brute)")
+    resultat = calculer_module3(fichiers_logs)
+    print("IP en erreur            :", resultat["ips_erreur"])
+    print("Logs par niveau         :", resultat["par_niveau"])
+    print("Logs par utilisateur    :", resultat["par_utilisateur"])
+    print("Blacklistées ET actives :", resultat["blacklist"]["intersection"])
+    print("Blacklistées inactives  :", resultat["blacklist"]["blacklist_seulement"])
+    print("Force brute             :", resultat["force_brute"])
+    print("Sans attaque            :", resultat["sans_attaque"])
+    return resultat
+
+
+# --------------------------------------------------------------------------
+# Module 4 : moteur de règles + audit
+# --------------------------------------------------------------------------
+
+def demo_module4(fichiers_logs: list[str], resultat_m3: dict | None = None) -> dict:
     """Démo du module 4 dans une fonction : locals() != globals() ici.
 
     resultat_m3 : le dictionnaire renvoyé par module3(), dont on réutilise
     les connaissances (force brute, IP en erreur, activité par utilisateur).
+    S'il n'est pas fourni, on lance le module 3 d'abord.
     """
-    print("\n Début du test du Module 4")
+    titre("MODULE 4 - Moteur de règles & introspection")
+
+    if resultat_m3 is None:
+        print("(Le module 4 a besoin du module 3 : calcul en cours...)")
+        resultat_m3 = calculer_module3(fichiers_logs)
 
     # 1) Ce que le module 4 récupère du module 3
     blacklist = construire_blacklist(resultat_m3)
@@ -114,4 +163,80 @@ def demo_module4(fichiers_logs, resultat_m3):
     return alertes
 
 
-demo_module4(fichiers, resultat)
+# --------------------------------------------------------------------------
+# Menu
+# --------------------------------------------------------------------------
+
+def tout_executer(fichiers_logs: list[str]) -> None:
+    demo_module1(fichiers_logs)
+    demo_module2(fichiers_logs)
+    resultat = demo_module3(fichiers_logs)
+    demo_module4(fichiers_logs, resultat)
+
+
+def choisir_fichiers(fichiers_actuels: list[str]) -> list[str]:
+    """Demande un ou plusieurs fichiers de logs (séparés par des virgules)."""
+    saisie = input("Chemin(s) du/des fichier(s), séparés par des virgules : ").strip()
+    if not saisie:
+        return fichiers_actuels
+
+    chemins = [c.strip() for c in saisie.split(",") if c.strip()]
+    manquants = [c for c in chemins if not Path(c).is_file()]
+    if manquants:
+        print("Fichier(s) introuvable(s) :", ", ".join(manquants))
+        return fichiers_actuels
+    return chemins
+
+
+def afficher_menu(fichiers_logs: list[str]) -> None:
+    print("\n" + "-" * 60)
+    print(" ENGINE D'ANALYSE DE LOGS - MENU")
+    print(f" Fichier(s) analysé(s) : {', '.join(fichiers_logs)}")
+    print("-" * 60)
+    print(" 1. Module 1 - Ingestion & générateurs")
+    print(" 2. Module 2 - Pipeline filter / map / match-case")
+    print(" 3. Module 3 - Agrégation & détection de force brute")
+    print(" 4. Module 4 - Moteur de règles & audit")
+    print(" 5. Tout exécuter (modules 1 à 4)")
+    print(" 6. Changer de fichier(s) de logs")
+    print(" 0. Quitter")
+
+
+def main() -> None:
+    fichiers_logs = [FICHIER_PAR_DEFAUT]
+
+    while True:
+        afficher_menu(fichiers_logs)
+        try:
+            choix = input("\nVotre choix : ").strip()
+        except (EOFError, KeyboardInterrupt):
+            print("\nAu revoir !")
+            break
+
+        try:
+            match choix:
+                case "1":
+                    demo_module1(fichiers_logs)
+                case "2":
+                    demo_module2(fichiers_logs)
+                case "3":
+                    demo_module3(fichiers_logs)
+                case "4":
+                    demo_module4(fichiers_logs)
+                case "5":
+                    tout_executer(fichiers_logs)
+                case "6":
+                    fichiers_logs = choisir_fichiers(fichiers_logs)
+                case "0" | "q":
+                    print("Au revoir !")
+                    break
+                case _:
+                    print("Choix invalide, tapez un nombre entre 0 et 6.")
+        except FileNotFoundError as erreur:
+            print(f"Erreur : fichier introuvable ({erreur.filename})")
+        except Exception as erreur:  # le menu ne doit jamais planter
+            print(f"Erreur pendant l'exécution : {erreur}")
+
+
+if __name__ == "__main__":
+    main()
