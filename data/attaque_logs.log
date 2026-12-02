@@ -1,0 +1,11 @@
+2026-11-05 09:00:00 INFO 192.168.1.10 user_admin Connexion réussie
+2026-11-05 09:01:10 ERROR 172.16.0.9 user_eve Échec d'authentification (mot de passe incorrect)
+2026-11-05 09:01:11 ERROR 172.16.0.9 user_eve Échec d'authentification (mot de passe incorrect)
+2026-11-05 09:01:12 ERROR 172.16.0.9 user_eve Échec d'authentification (mot de passe incorrect)
+2026-11-05 09:01:13 ERROR 172.16.0.9 user_eve Échec d'authentification (mot de passe incorrect)
+2026-11-05 09:01:14 ERROR 172.16.0.9 user_eve Échec d'authentification (mot de passe incorrect)
+2026-11-05 09:01:20 INFO 172.16.0.9 user_eve Connexion réussie
+2026-11-05 09:02:00 WARNING 172.16.0.9 user_eve Accès suspect au dossier /etc
+2026-11-05 09:03:00 CRITICAL 172.16.0.9 user_eve Tentative d'élévation de privilèges root
+2026-11-05 09:04:00 INFO 10.0.0.66 user_bot Requête API
+2026-11-05 09:05:00 WARNING 192.168.1.15 user_guest Tentative d'accès non autorisé

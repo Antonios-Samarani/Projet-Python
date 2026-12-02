@@ -1,7 +1,6 @@
 # defaultdict c'est un dictionnaire qui renvoie 0 si y'a pas de clé
 # On en a besoin pour lister les tentatives vu qu'on les a pas à l'avance
 from collections import defaultdict
-from email.mime import message
 
 # c'est la fonction qui vas lire tout ce que le module 1 lui envoie et le stocker dans des sets
 # On cherche à compter les ips actives, les ips avec erreur, le nombre d'occurence de chaque niveau, le nombre d'occurence de chaque utilisateur et à stocker les tentatives de connexion par ip

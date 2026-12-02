@@ -36,10 +36,11 @@ def decrire_variable(valeur: Any) -> dict[str, Any]:
 
 
 def filtrer_portee(portee: dict[str, Any]) -> dict[str, dict[str, Any]]:
-    """Garde les variables "utiles" : on ignore les __dunder__ et les modules."""
+    """Garde les variables "utiles" : on ignore les noms privés (_x, __dunder__,
+    variables internes de Jupyter) et les modules importés."""
     resultat = {}
     for nom, valeur in portee.items():
-        if nom.startswith("__"):
+        if nom.startswith("_") or nom in ("In", "Out"):
             continue
         if isinstance(valeur, types.ModuleType):
             continue
