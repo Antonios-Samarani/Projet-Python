@@ -3,6 +3,7 @@
 Lancement : python main.py
 """
 
+import argparse
 from pathlib import Path
 
 from src.ingestion import module_1
@@ -12,6 +13,19 @@ from src.pipeline import (
     normaliser_flux,
     analyser_et_router_log,
 )
+from src.aggregation import BLACKLIST, module3
+from src.regles import (
+    apply_security_rules,
+    construire_blacklist,
+    regle_ip_blacklistee,
+    regle_succes_apres_echec,
+    regle_utilisateur_hyperactif,
+    regle_niveau_grave,
+    regle_mot_suspect,
+    regle_log_corrompu,
+)
+from src.audit import audit_contexte, exporter_rapport_audit
+
 
 LOG_FILE = "exemple.txt"
 

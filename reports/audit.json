@@ -1,23 +1,23 @@
 {
-<<<<<<< HEAD
-  "date": "2026-12-02T15:24:46",
+  "date": "2026-12-02T15:45:18",
   "python": "3.14.8",
-  "nb_globales": 25,
-  "nb_locales": 5,
-=======
-  "date": "2026-12-02T14:59:29",
-  "python": "3.14.8",
-  "nb_globales": 28,
+  "nb_globales": 39,
   "nb_locales": 9,
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
   "fonctions_globales": [
+    "afficher_menu",
     "analyser_et_router_log",
     "apply_security_rules",
     "audit_contexte",
+    "calculer_module3",
+    "choisir_fichiers",
     "construire_blacklist",
+    "demo_module1",
+    "demo_module2",
+    "demo_module3",
     "demo_module4",
     "exporter_rapport_audit",
     "filtrer_par_severite",
+    "main",
     "module2",
     "module3",
     "module_1",
@@ -28,68 +28,101 @@
     "regle_mot_suspect",
     "regle_niveau_grave",
     "regle_succes_apres_echec",
-    "regle_utilisateur_hyperactif"
+    "regle_utilisateur_hyperactif",
+    "titre",
+    "tout_executer"
   ],
   "globales": {
+    "Path": {
+      "type": "type",
+      "taille_octets": 952,
+      "apercu": "<class 'pathlib.Path'>"
+    },
     "module_1": {
       "type": "function",
       "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function module_1 at 0x00000180B1D63B60>"
-=======
-      "apercu": "<function module_1 at 0x000002A0A75C3AB0>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
-    },
-    "module3": {
-      "type": "function",
-      "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function module3 at 0x00000180B21FEC40>"
-=======
-      "apercu": "<function module3 at 0x000002A0A7A8AB90>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
-    },
-    "filepaths": {
-      "type": "list",
-      "taille_octets": 64,
-      "apercu": "['exemple.txt']",
-      "longueur": 1
+      "apercu": "<function module_1 at 0x0000021561319380>"
     },
     "nettoyer_flux": {
       "type": "function",
       "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function nettoyer_flux at 0x00000180B1D637F0>"
-=======
-      "apercu": "<function nettoyer_flux at 0x000002A0A7A95FE0>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
+      "apercu": "<function nettoyer_flux at 0x000002156131A4B0>"
     },
     "filtrer_par_severite": {
       "type": "function",
       "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function filtrer_par_severite at 0x00000180B2264B40>"
-=======
-      "apercu": "<function filtrer_par_severite at 0x000002A0A7A96090>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
+      "apercu": "<function filtrer_par_severite at 0x000002156131A560>"
     },
     "normaliser_flux": {
       "type": "function",
       "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function normaliser_flux at 0x00000180B2264CA0>"
-=======
-      "apercu": "<function normaliser_flux at 0x000002A0A7B1D590>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
+      "apercu": "<function normaliser_flux at 0x000002156131A6C0>"
     },
     "analyser_et_router_log": {
       "type": "function",
       "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function analyser_et_router_log at 0x00000180B2264D50>"
-=======
-      "apercu": "<function analyser_et_router_log at 0x000002A0A7B1D640>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
+      "apercu": "<function analyser_et_router_log at 0x000002156131A770>"
+    },
+    "BLACKLIST": {
+      "type": "frozenset",
+      "taille_octets": 216,
+      "apercu": "frozenset({'10.0.0.66', '10.0.0.50', '10.0.0.99'})",
+      "longueur": 3
+    },
+    "module3": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function module3 at 0x0000021561817690>"
+    },
+    "apply_security_rules": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function apply_security_rules at 0x00000215618DB110>"
+    },
+    "construire_blacklist": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function construire_blacklist at 0x000002156187DA60>"
+    },
+    "regle_ip_blacklistee": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function regle_ip_blacklistee at 0x00000215618DA8D0>"
+    },
+    "regle_succes_apres_echec": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function regle_succes_apres_echec at 0x00000215618DAA30>"
+    },
+    "regle_utilisateur_hyperactif": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function regle_utilisateur_hyperactif at 0x00000215618DAB90>"
+    },
+    "regle_niveau_grave": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function regle_niveau_grave at 0x00000215618DACF0>"
+    },
+    "regle_mot_suspect": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function regle_mot_suspect at 0x00000215618DAE50>"
+    },
+    "regle_log_corrompu": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function regle_log_corrompu at 0x00000215618DAFB0>"
+    },
+    "audit_contexte": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function audit_contexte at 0x00000215618DB530>"
+    },
+    "exporter_rapport_audit": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function exporter_rapport_audit at 0x00000215618DB690>"
     },
     "LOG_FILE": {
       "type": "str",
@@ -99,29 +132,17 @@
     "flux_ingere": {
       "type": "generator",
       "taille_octets": 216,
-<<<<<<< HEAD
-      "apercu": "<generator object module_1 at 0x00000180B1DBD9A0>"
-=======
-      "apercu": "<generator object module_1 at 0x000002A0A75F7680>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
+      "apercu": "<generator object module_1 at 0x00000215618BC2E0>"
     },
     "flux_propre": {
       "type": "filter",
       "taille_octets": 48,
-<<<<<<< HEAD
-      "apercu": "<filter object at 0x00000180B2235810>"
-=======
-      "apercu": "<filter object at 0x000002A0A79A6A40>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
+      "apercu": "<filter object at 0x0000021560F05720>"
     },
     "flux_normalise": {
       "type": "map",
       "taille_octets": 56,
-<<<<<<< HEAD
-      "apercu": "<map object at 0x00000180B220C700>"
-=======
-      "apercu": "<map object at 0x000002A0A730F000>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
+      "apercu": "<map object at 0x0000021560EC3D80>"
     },
     "count": {
       "type": "int",
@@ -142,7 +163,7 @@
     "module2": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function module2 at 0x00000180B220A2A0>"
+      "apercu": "<function module2 at 0x0000021560EB3950>"
     },
     "fichiers": {
       "type": "list",
@@ -156,98 +177,60 @@
       "apercu": "{'ips_erreur': {'192.168.1.20', '10.0.0.50'}, 'par_niveau': {'INFO': 3, 'ERRO...",
       "longueur": 6
     },
-    "BLACKLIST": {
-      "type": "frozenset",
-      "taille_octets": 216,
-      "apercu": "frozenset({'10.0.0.66', '10.0.0.50', '10.0.0.99'})",
-      "longueur": 3
+    "FICHIER_PAR_DEFAUT": {
+      "type": "str",
+      "taille_octets": 61,
+      "apercu": "'data/sample_logs.log'"
     },
-    "apply_security_rules": {
+    "titre": {
       "type": "function",
       "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function apply_security_rules at 0x00000180B22BA560>"
-=======
-      "apercu": "<function apply_security_rules at 0x000002A0A7F9F060>"
+      "apercu": "<function titre at 0x00000215618DB7F0>"
     },
-    "construire_blacklist": {
+    "demo_module1": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function construire_blacklist at 0x000002A0A7B1DDD0>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
+      "apercu": "<function demo_module1 at 0x00000215618DB950>"
     },
-    "regle_ip_blacklistee": {
+    "demo_module2": {
       "type": "function",
       "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function regle_ip_blacklistee at 0x00000180B22652D0>"
-=======
-      "apercu": "<function regle_ip_blacklistee at 0x000002A0A7F9E820>"
+      "apercu": "<function demo_module2 at 0x00000215618DBAB0>"
     },
-    "regle_succes_apres_echec": {
+    "calculer_module3": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function regle_succes_apres_echec at 0x000002A0A7F9E980>"
+      "apercu": "<function calculer_module3 at 0x00000215618DBC10>"
     },
-    "regle_utilisateur_hyperactif": {
+    "demo_module3": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function regle_utilisateur_hyperactif at 0x000002A0A7F9EAE0>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
-    },
-    "regle_niveau_grave": {
-      "type": "function",
-      "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function regle_niveau_grave at 0x00000180B22BA140>"
-=======
-      "apercu": "<function regle_niveau_grave at 0x000002A0A7F9EC40>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
-    },
-    "regle_mot_suspect": {
-      "type": "function",
-      "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function regle_mot_suspect at 0x00000180B22BA2A0>"
-=======
-      "apercu": "<function regle_mot_suspect at 0x000002A0A7F9EDA0>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
-    },
-    "regle_log_corrompu": {
-      "type": "function",
-      "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function regle_log_corrompu at 0x00000180B22BA400>"
-=======
-      "apercu": "<function regle_log_corrompu at 0x000002A0A7F9EF00>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
-    },
-    "audit_contexte": {
-      "type": "function",
-      "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function audit_contexte at 0x00000180B2316E50>"
-=======
-      "apercu": "<function audit_contexte at 0x000002A0A7F43740>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
-    },
-    "exporter_rapport_audit": {
-      "type": "function",
-      "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function exporter_rapport_audit at 0x00000180B2316FB0>"
-=======
-      "apercu": "<function exporter_rapport_audit at 0x000002A0A7F438A0>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
+      "apercu": "<function demo_module3 at 0x00000215618DBD70>"
     },
     "demo_module4": {
       "type": "function",
       "taille_octets": 168,
-<<<<<<< HEAD
-      "apercu": "<function demo_module4 at 0x00000180B2264E00>"
-=======
-      "apercu": "<function demo_module4 at 0x000002A0A75C3690>"
->>>>>>> 7a41e4852fa7417f8fb268e761d99fb7fdc9fbab
+      "apercu": "<function demo_module4 at 0x00000215618DBED0>"
+    },
+    "tout_executer": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function tout_executer at 0x00000215618E80F0>"
+    },
+    "choisir_fichiers": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function choisir_fichiers at 0x00000215618E8250>"
+    },
+    "afficher_menu": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function afficher_menu at 0x00000215618E83B0>"
+    },
+    "main": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function main at 0x00000215618E8510>"
     }
   },
   "locales": {
@@ -277,7 +260,7 @@
     "regles": {
       "type": "tuple",
       "taille_octets": 96,
-      "apercu": "(<function regle_ip_blacklistee at 0x000002A0A7F9E820>, <function regle_succe...",
+      "apercu": "(<function regle_ip_blacklistee at 0x00000215618DA8D0>, <function regle_succe...",
       "longueur": 6
     },
     "alertes": {
@@ -289,7 +272,7 @@
     "regle": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function regle_log_corrompu at 0x000002A0A7F9EF00>"
+      "apercu": "<function regle_log_corrompu at 0x00000215618DAFB0>"
     },
     "liste": {
       "type": "list",
