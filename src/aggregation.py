@@ -1,6 +1,7 @@
 # defaultdict c'est un dictionnaire qui renvoie 0 si y'a pas de clé
 # On en a besoin pour lister les tentatives vu qu'on les a pas à l'avance
 from collections import defaultdict
+from email.mime import message
 
 # c'est la fonction qui vas lire tout ce que le module 1 lui envoie et le stocker dans des sets
 # On cherche à compter les ips actives, les ips avec erreur, le nombre d'occurence de chaque niveau, le nombre d'occurence de chaque utilisateur et à stocker les tentatives de connexion par ip
@@ -39,9 +40,10 @@ def collecter(d): # records c'est tout ce qu'on recoit de module 1/ le flux de d
             par_utilisateur[utilisateur] += 1
 
         # on sotcke les tentatives de connexion et leur reussite ou echec pour chaque ip
-        if "Échec" in message:
+        message = message.lower()
+        if "échec" in message:
             tentatives[ip].append(False)
-        elif "Connexion réussie" in message:
+        elif "connexion réussie" in message:
             tentatives[ip].append(True)
 
     return ips_actives, ips_erreur, par_niveau, par_utilisateur, tentatives # on revoie nos 5 données du coup

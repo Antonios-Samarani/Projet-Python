@@ -36,7 +36,7 @@ print(f"\n Test terminé ! Total de logs valides traités : {count}")
 
 # test du module 3
 fichiers = ["data/sample_logs.log"]
-resultat = module3(module_1(fichiers))
+resultat = module3(normaliser_flux(nettoyer_flux(module_1(fichiers))))
 print("IP en erreur           :", resultat["ips_erreur"])
 print("Logs par niveau        :", resultat["par_niveau"])
 print("Logs par utilisateur   :", resultat["par_utilisateur"])
