@@ -34,6 +34,9 @@ for log in flux_normalise:
 
 print(f"\n Test terminé ! Total de logs valides traités : {count}")
 
+def module2(FILEPATHS):
+    return normaliser_flux(nettoyer_flux(module_1(FILEPATHS)))
+
 # test du module 3
 fichiers = ["data/sample_logs.log"]
 resultat = module3(normaliser_flux(nettoyer_flux(module_1(fichiers))))
