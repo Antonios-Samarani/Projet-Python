@@ -1,12 +1,13 @@
 {
-  "date": "2026-12-02T14:44:30",
+  "date": "2026-12-02T14:59:29",
   "python": "3.14.8",
-  "nb_globales": 24,
-  "nb_locales": 5,
+  "nb_globales": 28,
+  "nb_locales": 9,
   "fonctions_globales": [
     "analyser_et_router_log",
     "apply_security_rules",
     "audit_contexte",
+    "construire_blacklist",
     "demo_module4",
     "exporter_rapport_audit",
     "filtrer_par_severite",
@@ -17,18 +18,20 @@
     "regle_ip_blacklistee",
     "regle_log_corrompu",
     "regle_mot_suspect",
-    "regle_niveau_grave"
+    "regle_niveau_grave",
+    "regle_succes_apres_echec",
+    "regle_utilisateur_hyperactif"
   ],
   "globales": {
     "module_1": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function module_1 at 0x0000018FABD93B60>"
+      "apercu": "<function module_1 at 0x000002A0A75C3AB0>"
     },
     "module3": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function module3 at 0x0000018FAC22EC40>"
+      "apercu": "<function module3 at 0x000002A0A7A8AB90>"
     },
     "filepaths": {
       "type": "list",
@@ -39,22 +42,22 @@
     "nettoyer_flux": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function nettoyer_flux at 0x0000018FABD937F0>"
+      "apercu": "<function nettoyer_flux at 0x000002A0A7A95FE0>"
     },
     "filtrer_par_severite": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function filtrer_par_severite at 0x0000018FAC294B40>"
+      "apercu": "<function filtrer_par_severite at 0x000002A0A7A96090>"
     },
     "normaliser_flux": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function normaliser_flux at 0x0000018FAC294CA0>"
+      "apercu": "<function normaliser_flux at 0x000002A0A7B1D590>"
     },
     "analyser_et_router_log": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function analyser_et_router_log at 0x0000018FAC294D50>"
+      "apercu": "<function analyser_et_router_log at 0x000002A0A7B1D640>"
     },
     "LOG_FILE": {
       "type": "str",
@@ -64,17 +67,17 @@
     "flux_ingere": {
       "type": "generator",
       "taille_octets": 216,
-      "apercu": "<generator object module_1 at 0x0000018FABDED9A0>"
+      "apercu": "<generator object module_1 at 0x000002A0A75F7680>"
     },
     "flux_propre": {
       "type": "filter",
       "taille_octets": 48,
-      "apercu": "<filter object at 0x0000018FAC2695D0>"
+      "apercu": "<filter object at 0x000002A0A79A6A40>"
     },
     "flux_normalise": {
       "type": "map",
       "taille_octets": 56,
-      "apercu": "<map object at 0x0000018FAC23C600>"
+      "apercu": "<map object at 0x000002A0A730F000>"
     },
     "count": {
       "type": "int",
@@ -104,45 +107,66 @@
       "apercu": "{'ips_erreur': {'192.168.1.20', '10.0.0.50'}, 'par_niveau': {'INFO': 3, 'ERRO...",
       "longueur": 6
     },
+    "BLACKLIST": {
+      "type": "frozenset",
+      "taille_octets": 216,
+      "apercu": "frozenset({'10.0.0.66', '10.0.0.50', '10.0.0.99'})",
+      "longueur": 3
+    },
     "apply_security_rules": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function apply_security_rules at 0x0000018FAC2EE4B0>"
+      "apercu": "<function apply_security_rules at 0x000002A0A7F9F060>"
+    },
+    "construire_blacklist": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function construire_blacklist at 0x000002A0A7B1DDD0>"
     },
     "regle_ip_blacklistee": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function regle_ip_blacklistee at 0x0000018FAC295220>"
+      "apercu": "<function regle_ip_blacklistee at 0x000002A0A7F9E820>"
+    },
+    "regle_succes_apres_echec": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function regle_succes_apres_echec at 0x000002A0A7F9E980>"
+    },
+    "regle_utilisateur_hyperactif": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function regle_utilisateur_hyperactif at 0x000002A0A7F9EAE0>"
     },
     "regle_niveau_grave": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function regle_niveau_grave at 0x0000018FAC2EE090>"
+      "apercu": "<function regle_niveau_grave at 0x000002A0A7F9EC40>"
     },
     "regle_mot_suspect": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function regle_mot_suspect at 0x0000018FAC2EE1F0>"
+      "apercu": "<function regle_mot_suspect at 0x000002A0A7F9EDA0>"
     },
     "regle_log_corrompu": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function regle_log_corrompu at 0x0000018FAC2EE350>"
+      "apercu": "<function regle_log_corrompu at 0x000002A0A7F9EF00>"
     },
     "audit_contexte": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function audit_contexte at 0x0000018FAC342DA0>"
+      "apercu": "<function audit_contexte at 0x000002A0A7F43740>"
     },
     "exporter_rapport_audit": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function exporter_rapport_audit at 0x0000018FAC342F00>"
+      "apercu": "<function exporter_rapport_audit at 0x000002A0A7F438A0>"
     },
     "demo_module4": {
       "type": "function",
       "taille_octets": 168,
-      "apercu": "<function demo_module4 at 0x0000018FAC23A2A0>"
+      "apercu": "<function demo_module4 at 0x000002A0A75C3690>"
     }
   },
   "locales": {
@@ -152,16 +176,39 @@
       "apercu": "['data/sample_logs.log']",
       "longueur": 1
     },
+    "resultat_m3": {
+      "type": "dict",
+      "taille_octets": 272,
+      "apercu": "{'ips_erreur': {'192.168.1.20', '10.0.0.50'}, 'par_niveau': {'INFO': 3, 'ERRO...",
+      "longueur": 6
+    },
+    "blacklist": {
+      "type": "frozenset",
+      "taille_octets": 216,
+      "apercu": "frozenset({'10.0.0.66', '10.0.0.50', '10.0.0.99'})",
+      "longueur": 3
+    },
+    "ajoutees": {
+      "type": "str",
+      "taille_octets": 83,
+      "apercu": "'aucune (déjà blacklistées)'"
+    },
+    "regles": {
+      "type": "tuple",
+      "taille_octets": 96,
+      "apercu": "(<function regle_ip_blacklistee at 0x000002A0A7F9E820>, <function regle_succe...",
+      "longueur": 6
+    },
     "alertes": {
       "type": "dict",
       "taille_octets": 184,
-      "apercu": "{'regle_ip_blacklistee': ['IP blacklistée 10.0.0.50 active (user=user_john)',...",
-      "longueur": 4
+      "apercu": "{'regle_ip_blacklistee': ['IP blacklistée 10.0.0.50 active (user=user_john)']...",
+      "longueur": 5
     },
-    "nom_regle": {
-      "type": "str",
-      "taille_octets": 59,
-      "apercu": "'regle_log_corrompu'"
+    "regle": {
+      "type": "function",
+      "taille_octets": 168,
+      "apercu": "<function regle_log_corrompu at 0x000002A0A7F9EF00>"
     },
     "liste": {
       "type": "list",
