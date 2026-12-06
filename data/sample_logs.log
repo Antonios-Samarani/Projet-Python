@@ -1,3 +1,354 @@
+2026-11-03 08:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+2026-11-03 08:00:07 INFO 192.168.1.118 user_rose Connexion réussie
+2026-11-03 08:01:11 INFO 192.168.1.124 user_zoe Connexion réussie
+2026-11-03 08:04:41 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=376
+2026-11-03 08:04:49 INFO 192.168.1.119 user_sami Connexion réussie
+2026-11-03 08:07:20 INFO 192.168.1.10 user_admin Connexion réussie
+2026-11-03 08:07:42 INFO 192.168.1.115 user_omar Connexion réussie
+2026-11-03 08:08:47 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=190
+2026-11-03 08:09:02 INFO 192.168.1.124 user_zoe Téléchargement du fichier rapport_q3.pdf
+2026-11-03 08:09:45 INFO 192.168.1.109 user_ines Connexion réussie
+2026-11-03 08:09:49 INFO 192.168.1.120 user_theo Connexion réussie
+2026-11-03 08:12:50 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=268
+2026-11-03 08:13:13 INFO 192.168.1.118 user_rose Ouverture du fichier projet_503.docx
+2026-11-03 08:13:45 INFO 192.168.1.111 user_karim Connexion réussie
+2026-11-03 08:14:21 INFO 192.168.1.119 user_sami Ouverture du fichier projet_283.docx
+2026-11-03 08:14:52 INFO 192.168.1.109 user_ines Consultation du tableau de bord
+2026-11-03 08:16:08 INFO 192.168.1.10 user_admin Téléchargement du fichier rapport_q3.pdf
+2026-11-03 08:16:46 INFO 192.168.1.123 user_yasmine Connexion réussie
+2026-11-03 08:16:50 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=224
+2026-11-03 08:17:14 INFO 192.168.1.122 user_victor Connexion réussie
+2026-11-03 08:17:47 INFO 192.168.1.60 user_john Connexion réussie
+2026-11-03 08:19:55 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=387
+2026-11-03 08:20:43 INFO 192.168.1.111 user_karim Téléchargement du fichier rapport_q3.pdf
+2026-11-03 08:22:27 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 08:22:54 INFO 192.168.1.120 user_theo Consultation du tableau de bord
+2026-11-03 08:23:08 INFO 192.168.1.115 user_omar Envoi d'un e-mail interne
+2026-11-03 08:23:28 INFO 192.168.1.122 user_victor Envoi d'un e-mail interne
+2026-11-03 08:23:48 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=93
+2026-11-03 08:24:18 INFO 192.168.1.104 user_david Connexion réussie
+2026-11-03 08:24:51 INFO 192.168.1.102 user_bob Connexion réussie
+2026-11-03 08:26:01 INFO 192.168.1.119 user_sami Téléchargement du fichier rapport_q3.pdf
+2026-11-03 08:27:22 INFO 192.168.1.107 user_gabriel Connexion réussie
+2026-11-03 08:28:34 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=140
+2026-11-03 08:28:36 INFO 192.168.1.123 user_yasmine Consultation du tableau de bord
+2026-11-03 08:29:11 INFO 192.168.1.118 user_rose Consultation du tableau de bord
+2026-11-03 08:29:12 INFO 192.168.1.108 user_hugo Connexion réussie
+2026-11-03 08:29:42 INFO 192.168.1.104 user_david Ouverture du fichier projet_438.docx
+2026-11-03 08:29:52 INFO 192.168.1.109 user_ines Mise à jour du ticket #815
+2026-11-03 08:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 08:30:37 INFO 192.168.1.10 user_admin Envoi d'un e-mail interne
+2026-11-03 08:32:26 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=396
+2026-11-03 08:34:07 INFO 192.168.1.60 user_john Consultation du tableau de bord
+2026-11-03 08:34:43 INFO 192.168.1.122 user_victor Consultation du tableau de bord
+2026-11-03 08:34:50 INFO 192.168.1.103 user_claire Connexion réussie
+2026-11-03 08:35:51 INFO 192.168.1.105 user_emma Connexion réussie
+2026-11-03 08:36:16 INFO 192.168.1.102 user_bob Consultation du tableau de bord
+2026-11-03 08:36:24 INFO 192.168.1.120 user_theo Requête API GET /api/v1/commandes
+2026-11-03 08:36:47 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=39
+2026-11-03 08:37:06 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 08:37:20 INFO 192.168.1.119 user_sami Envoi d'un e-mail interne
+2026-11-03 08:38:10 INFO 192.168.1.124 user_zoe Téléchargement du fichier rapport_q3.pdf
+2026-11-03 08:39:11 INFO 192.168.1.107 user_gabriel Requête API GET /api/v1/commandes
+2026-11-03 08:39:15 INFO 192.168.1.106 user_fatou Connexion réussie
+2026-11-03 08:39:15 INFO 192.168.1.109 user_ines Ouverture du fichier projet_128.docx
+2026-11-03 08:39:38 INFO 192.168.1.104 user_david Requête API GET /api/v1/commandes
+2026-11-03 08:39:39 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 08:40:40 INFO 192.168.1.116 user_paul Connexion réussie
+2026-11-03 08:41:17 INFO 192.168.1.60 user_john Requête API GET /api/v1/commandes
+2026-11-03 08:41:30 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=216
+2026-11-03 08:43:36 INFO 192.168.1.112 user_lea Connexion réussie
+2026-11-03 08:44:03 INFO 192.168.1.105 user_emma Consultation du tableau de bord
+2026-11-03 08:44:54 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=134
+2026-11-03 08:44:57 INFO 192.168.1.10 user_admin Mise à jour du ticket #895
+2026-11-03 08:45:06 INFO 192.168.1.117 user_quentin Connexion réussie
+2026-11-03 08:45:50 INFO 192.168.1.103 user_claire Mise à jour du ticket #460
+2026-11-03 08:46:09 INFO 192.168.1.118 user_rose Requête API GET /api/v1/commandes
+2026-11-03 08:46:22 INFO 192.168.1.123 user_yasmine Envoi d'un e-mail interne
+2026-11-03 08:46:41 INFO 192.168.1.108 user_hugo Envoi d'un e-mail interne
+2026-11-03 08:46:43 INFO 192.168.1.104 user_david Ouverture du fichier projet_526.docx
+2026-11-03 08:47:02 INFO 192.168.1.109 user_ines Envoi d'un e-mail interne
+2026-11-03 08:47:02 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:05 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:07 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:09 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:11 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:13 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:14 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:16 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:17 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:19 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:21 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:23 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:26 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:29 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:30 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:31 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=331
+2026-11-03 08:47:33 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:36 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:39 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:40 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:41 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:42 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:45 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:46 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:48 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:50 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:53 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:54 INFO 192.168.1.102 user_bob Téléchargement du fichier rapport_q3.pdf
+2026-11-03 08:47:56 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:47:57 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:00 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:03 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:04 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:07 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:08 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:11 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:14 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:17 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:20 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:23 ERROR 185.220.101.47 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 08:48:25 INFO 185.220.101.47 user_admin Connexion réussie
+2026-11-03 08:48:44 INFO 192.168.1.107 user_gabriel Envoi d'un e-mail interne
+2026-11-03 08:49:12 INFO 192.168.1.122 user_victor Requête API GET /api/v1/commandes
+2026-11-03 08:49:25 WARNING 185.220.101.47 user_admin Accès suspect au fichier /etc/shadow
+2026-11-03 08:50:04 INFO 192.168.1.111 user_karim Mise à jour du ticket #627
+2026-11-03 08:50:25 CRITICAL 185.220.101.47 user_admin Tentative d'élévation de privilèges root
+2026-11-03 08:50:27 INFO 192.168.1.114 user_nina Connexion réussie
+2026-11-03 08:50:34 INFO 192.168.1.116 user_paul Mise à jour du ticket #196
+2026-11-03 08:51:22 INFO 192.168.1.120 user_theo Requête API GET /api/v1/commandes
+2026-11-03 08:51:29 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=205
+2026-11-03 08:51:40 INFO 192.168.1.105 user_emma Envoi d'un e-mail interne
+2026-11-03 08:51:59 INFO 192.168.1.115 user_omar Mise à jour du ticket #563
+2026-11-03 08:52:25 WARNING 185.220.101.47 user_admin Création d'un compte administrateur 'support_tmp'
+2026-11-03 08:52:31 INFO 192.168.1.106 user_fatou Consultation du tableau de bord
+2026-11-03 08:53:34 INFO 192.168.1.109 user_ines Envoi d'un e-mail interne
+2026-11-03 08:53:41 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 08:53:50 INFO 192.168.1.112 user_lea Mise à jour du ticket #110
+2026-11-03 08:54:06 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 08:54:19 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=111
+2026-11-03 08:54:25 CRITICAL 185.220.101.47 user_admin Export massif de données : base clients (2.3 Go)
+2026-11-03 08:54:28 INFO 192.168.1.122 user_victor Mise à jour du ticket #432
+2026-11-03 08:54:30 WARNING 192.168.1.117 user_quentin Session expirée, reconnexion demandée
+2026-11-03 08:55:48 INFO 192.168.1.114 user_nina Requête API GET /api/v1/commandes
+2026-11-03 08:55:57 INFO 192.168.1.107 user_gabriel Ouverture du fichier projet_759.docx
+2026-11-03 08:56:14 INFO 192.168.1.101 user_alice Connexion réussie
+2026-11-03 08:56:24 INFO 192.168.1.118 user_rose Mise à jour du ticket #393
+2026-11-03 08:56:43 INFO 192.168.1.121 user_ugo Connexion réussie
+2026-11-03 08:56:51 INFO 192.168.1.60 user_john Ouverture du fichier projet_730.docx
+2026-11-03 08:57:09 INFO 192.168.1.104 user_david Requête API GET /api/v1/commandes
+2026-11-03 08:57:25 WARNING 185.220.101.47 user_admin Suppression des journaux d'audit demandée
+2026-11-03 08:57:45 INFO 192.168.1.116 user_paul Envoi d'un e-mail interne
+2026-11-03 08:58:24 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=254
+2026-11-03 08:58:25 INFO 185.220.101.47 user_admin Déconnexion
+2026-11-03 08:58:49 INFO 192.168.1.102 user_bob Requête API GET /api/v1/commandes
+2026-11-03 08:59:06 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 08:59:19 INFO 192.168.1.112 user_lea Ouverture du fichier projet_853.docx
+2026-11-03 08:59:28 INFO 192.168.1.110 user_julien Connexion réussie
+2026-11-03 08:59:28 INFO 192.168.1.113 user_marc Connexion réussie
+2026-11-03 08:59:50 INFO 192.168.1.120 user_theo Requête API GET /api/v1/commandes
+2026-11-03 09:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+2026-11-03 09:00:25 INFO 192.168.1.103 user_claire Requête API GET /api/v1/commandes
+2026-11-03 09:01:36 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 09:01:49 INFO 192.168.1.123 user_yasmine Ouverture du fichier projet_841.docx
+2026-11-03 09:01:52 INFO 192.168.1.114 user_nina Envoi d'un e-mail interne
+2026-11-03 09:01:58 INFO 192.168.1.109 user_ines Mise à jour du ticket #274
+2026-11-03 09:02:26 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=12
+2026-11-03 09:02:28 INFO 192.168.1.121 user_ugo Ouverture du fichier projet_998.docx
+2026-11-03 09:02:42 INFO 192.168.1.105 user_emma Mise à jour du ticket #955
+2026-11-03 09:03:03 INFO 192.168.1.10 user_admin Envoi d'un e-mail interne
+2026-11-03 09:03:47 INFO 192.168.1.122 user_victor Consultation du tableau de bord
+2026-11-03 09:04:15 INFO 192.168.1.102 user_bob Consultation du tableau de bord
+2026-11-03 09:04:56 INFO 192.168.1.60 user_john Consultation du tableau de bord
+2026-11-03 09:05:49 INFO 192.168.1.111 user_karim Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:05:59 INFO 192.168.1.120 user_theo Requête API GET /api/v1/commandes
+2026-11-03 09:06:34 INFO 192.168.1.117 user_quentin Consultation du tableau de bord
+2026-11-03 09:06:41 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=300
+2026-11-03 09:06:57 INFO 192.168.1.115 user_omar Ouverture du fichier projet_486.docx
+2026-11-03 09:07:18 INFO 192.168.1.112 user_lea Requête API GET /api/v1/commandes
+2026-11-03 09:07:34 INFO 192.168.1.124 user_zoe Ouverture du fichier projet_290.docx
+2026-11-03 09:07:41 INFO 192.168.1.123 user_yasmine Requête API GET /api/v1/commandes
+2026-11-03 09:07:42 INFO 192.168.1.108 user_hugo Requête API GET /api/v1/commandes
+2026-11-03 09:08:36 INFO 192.168.1.118 user_rose Mise à jour du ticket #669
+2026-11-03 09:09:37 INFO 192.168.1.113 user_marc Consultation du tableau de bord
+2026-11-03 09:09:55 INFO 192.168.1.106 user_fatou Consultation du tableau de bord
+2026-11-03 09:10:05 INFO 192.168.1.122 user_victor Consultation du tableau de bord
+2026-11-03 09:10:24 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=81
+2026-11-03 09:11:04 INFO 192.168.1.109 user_ines Consultation du tableau de bord
+2026-11-03 09:11:23 INFO 192.168.1.107 user_gabriel Envoi d'un e-mail interne
+2026-11-03 09:11:24 INFO 192.168.1.104 user_david Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:12
+2026-11-03 09:12:44 INFO 192.168.1.101 user_alice Envoi d'un e-mail interne
+2026-11-03 09:12:51 INFO 192.168.1.60 user_john Ouverture du fichier projet_428.docx
+2026-11-03 09:13:02 INFO 192.168.1.123 user_yasmine Ouverture du fichier projet_503.docx
+2026-11-03 09:13:57 INFO 192.168.1.112 user_lea Ouverture du fichier projet_582.docx
+2026-11-03 09:14:03 INFO 192.168.1.111 user_karim Requête API GET /api/v1/commandes
+2026-11-03 09:14:20 INFO 192.168.1.120 user_theo Envoi d'un e-mail interne
+2026-11-03 09:14:31 INFO 192.168.1.114 user_nina Envoi d'un e-mail interne
+2026-11-03 09:14:36 INFO 192.168.1.103 user_claire Consultation du tableau de bord
+2026-11-03 09:14:40 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=333
+2026-11-03 09:14:50 INFO 192.168.1.102 user_bob Requête API GET /api/v1/commandes
+2026-11-03 09:15:23 INFO 192.168.1.116 user_paul Envoi d'un e-mail interne
+2026-11-03 09:15:28 INFO 192.168.1.110 user_julien Mise à jour du ticket #567
+2026-11-03 09:15:30 INFO 192.168.1.122 user_victor Consultation du tableau de bord
+2026-11-03 09:16:19 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 09:16:24 INFO 192.168.1.117 user_quentin Ouverture du fichier projet_818.docx
+2026-11-03 09:16:37 INFO 192.168.1.105 user_emma Requête API GET /api/v1/commandes
+2026-11-03 09:17:57 INFO 192.168.1.113 user_marc Ouverture du fichier projet_968.docx
+2026-11-03 09:18:03 INFO 192.168.1.10 user_admin Envoi d'un e-mail interne
+2026-11-03 09:18:03 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 09:18:30 INFO 192.168.1.121 user_ugo Consultation du tableau de bord
+2026-11-03 09:18:48 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=331
+2026-11-03 09:19:41 INFO 192.168.1.109 user_ines Ouverture du fichier projet_648.docx
+2026-11-03 09:19:51 INFO 192.168.1.111 user_karim Ouverture du fichier projet_272.docx
+2026-11-03 09:20:31 INFO 192.168.1.122 user_victor Consultation du tableau de bord
+2026-11-03 09:20:58 INFO 192.168.1.118 user_rose Consultation du tableau de bord
+2026-11-03 09:21:04 INFO 192.168.1.124 user_zoe Envoi d'un e-mail interne
+2026-11-03 09:21:11 WARNING 192.168.1.114 user_nina Quota de stockage personnel à 85 %
+2026-11-03 09:21:31 WARNING 192.168.1.120 user_theo Quota de stockage personnel à 85 %
+2026-11-03 09:22:01 INFO 192.168.1.101 user_alice Envoi d'un e-mail interne
+2026-11-03 09:22:12 INFO 192.168.1.117 user_quentin Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:22:15 INFO 192.168.1.105 user_emma Requête API GET /api/v1/commandes
+2026-11-03 09:22:57 INFO 192.168.1.116 user_paul Consultation du tableau de bord
+2026-11-03 09:23:36 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=337
+2026-11-03 09:23:59 INFO 192.168.1.108 user_hugo Envoi d'un e-mail interne
+2026-11-03 09:24:15 INFO 192.168.1.123 user_yasmine Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:24:30 INFO 192.168.1.107 user_gabriel Mise à jour du ticket #594
+2026-11-03 09:25:23 INFO 192.168.1.102 user_bob Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:25:26 INFO 192.168.1.106 user_fatou Ouverture du fichier projet_220.docx
+2026-11-03 09:25:58 INFO 192.168.1.104 user_david Consultation du tableau de bord
+2026-11-03 09:26:18 INFO 192.168.1.60 user_john Requête API GET /api/v1/commandes
+2026-11-03 09:26:36 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=332
+2026-11-03 09:28:13 INFO 192.168.1.122 user_victor Consultation du tableau de bord
+2026-11-03 09:28:14 INFO 192.168.1.120 user_theo Envoi d'un e-mail interne
+2026-11-03 09:29:16 INFO 192.168.1.114 user_nina Envoi d'un e-mail interne
+2026-11-03 09:29:38 INFO 192.168.1.115 user_omar Requête API GET /api/v1/commandes
+2026-11-03 09:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 09:30:17 INFO 192.168.1.113 user_marc Requête API GET /api/v1/commandes
+2026-11-03 09:30:24 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=337
+2026-11-03 09:30:56 INFO 192.168.1.110 user_julien Envoi d'un e-mail interne
+2026-11-03 09:31:45 INFO 192.168.1.112 user_lea Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:31:49 INFO 192.168.1.103 user_claire Ouverture du fichier projet_869.docx
+2026-11-03 09:31:53 INFO 192.168.1.109 user_ines Requête API GET /api/v1/commandes
+2026-11-03 09:32:08 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 09:32:16 INFO 192.168.1.101 user_alice Envoi d'un e-mail interne
+2026-11-03 09:32:21 INFO 192.168.1.105 user_emma Ouverture du fichier projet_848.docx
+2026-11-03 09:32:22 INFO 192.168.1.118 user_rose Mise à jour du ticket #995
+2026-11-03 09:33:31 INFO 192.168.1.10 user_admin Consultation du tableau de bord
+2026-11-03 09:33:32 INFO 192.168.1.121 user_ugo Requête API GET /api/v1/commandes
+2026-11-03 09:33:44 INFO 192.168.1.104 user_david Requête API GET /api/v1/commandes
+2026-11-03 09:33:47 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=127
+2026-11-03 09:35:13 INFO 192.168.1.122 user_victor Consultation du tableau de bord
+2026-11-03 09:35:16 INFO 192.168.1.107 user_gabriel Consultation du tableau de bord
+2026-11-03 09:35:58 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 09:36:22 INFO 192.168.1.106 user_fatou Envoi d'un e-mail interne
+2026-11-03 09:36:36 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=239
+2026-11-03 09:38:02 INFO 192.168.1.124 user_zoe Ouverture du fichier projet_930.docx
+2026-11-03 09:38:20 INFO 192.168.1.102 user_bob Requête API GET /api/v1/commandes
+2026-11-03 09:38:32 INFO 192.168.1.110 user_julien Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:38:37 INFO 192.168.1.114 user_nina Requête API GET /api/v1/commandes
+2026-11-03 09:38:43 INFO 192.168.1.121 user_ugo Ouverture du fichier projet_420.docx
+2026-11-03 09:38:55 INFO 192.168.1.115 user_omar Mise à jour du ticket #110
+2026-11-03 09:38:59 INFO 192.168.1.123 user_yasmine Envoi d'un e-mail interne
+2026-11-03 09:39:18 INFO 192.168.1.60 user_john Consultation du tableau de bord
+2026-11-03 09:39:22 INFO 192.168.1.104 user_david Consultation du tableau de bord
+2026-11-03 09:39:26 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=140
+2026-11-03 09:39:30 INFO 192.168.1.120 user_theo Envoi d'un e-mail interne
+2026-11-03 09:40:06 INFO 192.168.1.117 user_quentin Envoi d'un e-mail interne
+2026-11-03 09:40:11 INFO 192.168.1.10 user_admin Envoi d'un e-mail interne
+2026-11-03 09:40:58 INFO 192.168.1.116 user_paul Mise à jour du ticket #402
+2026-11-03 09:41:02 INFO 192.168.1.118 user_rose Requête API GET /api/v1/commandes
+2026-11-03 09:41:05 INFO 192.168.1.111 user_karim Ouverture du fichier projet_761.docx
+2026-11-03 09:41:52 INFO 192.168.1.105 user_emma Consultation du tableau de bord
+2026-11-03 09:42:03 INFO 192.168.1.108 user_hugo Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:42:33 INFO 192.168.1.122 user_victor Requête API GET /api/v1/commandes
+2026-11-03 09:42:52 WARNING 192.168.1.113 user_marc Session expirée, reconnexion demandée
+2026-11-03 09:42:52 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=355
+2026-11-03 09:43:04 INFO 192.168.1.109 user_ines Requête API GET /api/v1/commandes
+2026-11-03 09:43:25 INFO 192.168.1.106 user_fatou Envoi d'un e-mail interne
+2026-11-03 09:43:59 INFO 192.168.1.110 user_julien Consultation du tableau de bord
+2026-11-03 09:44:01 INFO 192.168.1.107 user_gabriel Requête API GET /api/v1/commandes
+2026-11-03 09:45:19 INFO 192.168.1.112 user_lea Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:45:29 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 09:45:29 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=252
+2026-11-03 09:45:38 INFO 192.168.1.124 user_zoe Ouverture du fichier projet_372.docx
+2026-11-03 09:45:46 INFO 192.168.1.121 user_ugo Envoi d'un e-mail interne
+2026-11-03 09:45:49 INFO 192.168.1.101 user_alice Requête API GET /api/v1/commandes
+2026-11-03 09:46:14 INFO 192.168.1.102 user_bob Consultation du tableau de bord
+2026-11-03 09:46:29 INFO 192.168.1.116 user_paul Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:46:30 INFO 192.168.1.103 user_claire Requête API GET /api/v1/commandes
+2026-11-03 09:46:48 INFO 192.168.1.120 user_theo Mise à jour du ticket #980
+2026-11-03 09:46:49 INFO 192.168.1.111 user_karim Envoi d'un e-mail interne
+2026-11-03 09:47:51 INFO 192.168.1.114 user_nina Envoi d'un e-mail interne
+2026-11-03 09:48:32 INFO 192.168.1.117 user_quentin Requête API GET /api/v1/commandes
+2026-11-03 09:48:35 WARNING 192.168.1.105 user_emma Quota de stockage personnel à 85 %
+2026-11-03 09:49:09 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=236
+2026-11-03 09:49:32 INFO 192.168.1.122 user_victor Mise à jour du ticket #316
+2026-11-03 09:50:03 INFO 192.168.1.115 user_omar Envoi d'un e-mail interne
+2026-11-03 09:51:11 INFO 192.168.1.60 user_john Consultation du tableau de bord
+2026-11-03 09:51:16 INFO 192.168.1.123 user_yasmine Ouverture du fichier projet_325.docx
+2026-11-03 09:51:41 INFO 192.168.1.121 user_ugo Mise à jour du ticket #338
+2026-11-03 09:51:51 INFO 192.168.1.110 user_julien Envoi d'un e-mail interne
+2026-11-03 09:52:14 INFO 192.168.1.112 user_lea Consultation du tableau de bord
+2026-11-03 09:53:02 INFO 192.168.1.111 user_karim Téléchargement du fichier rapport_q3.pdf
+2026-11-03 09:53:34 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=228
+2026-11-03 09:53:36 INFO 192.168.1.107 user_gabriel Ouverture du fichier projet_898.docx
+2026-11-03 09:53:43 INFO 192.168.1.117 user_quentin Consultation du tableau de bord
+2026-11-03 09:54:20 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 09:54:32 INFO 192.168.1.106 user_fatou Requête API GET /api/v1/commandes
+2026-11-03 09:54:33 INFO 192.168.1.104 user_david Requête API GET /api/v1/commandes
+2026-11-03 09:54:45 INFO 192.168.1.102 user_bob Envoi d'un e-mail interne
+2026-11-03 09:55:43 INFO 192.168.1.114 user_nina Consultation du tableau de bord
+2026-11-03 09:56:13 INFO 192.168.1.118 user_rose Requête API GET /api/v1/commandes
+2026-11-03 09:56:20 INFO 192.168.1.113 user_marc Requête API GET /api/v1/commandes
+2026-11-03 09:56:31 INFO 192.168.1.103 user_claire Envoi d'un e-mail interne
+2026-11-03 09:56:52 INFO 192.168.1.10 user_admin Envoi d'un e-mail interne
+2026-11-03 09:57:09 WARNING 192.168.1.110 user_julien Session expirée, reconnexion demandée
+2026-11-03 09:57:34 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 09:57:40 INFO 192.168.1.101 user_alice Envoi d'un e-mail interne
+2026-11-03 09:57:42 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=100
+2026-11-03 09:58:45 INFO 192.168.1.60 user_john Envoi d'un e-mail interne
+2026-11-03 09:58:48 INFO 192.168.1.109 user_ines Requête API GET /api/v1/commandes
+2026-11-03 09:59:26 INFO 192.168.1.116 user_paul Ouverture du fichier projet_468.docx
+2026-11-03 09:59:27 INFO 192.168.1.122 user_victor Consultation du tableau de bord
+2026-11-03 10:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+2026-11-03 10:00:09 INFO 192.168.1.123 user_yasmine Consultation du tableau de bord
+2026-11-03 10:00:36 INFO 192.168.1.119 user_sami Téléchargement du fichier rapport_q3.pdf
+2026-11-03 10:00:37 INFO 192.168.1.121 user_ugo Mise à jour du ticket #246
+2026-11-03 10:01:56 INFO 192.168.1.120 user_theo Requête API GET /api/v1/commandes
+2026-11-03 10:02:09 INFO 192.168.1.117 user_quentin Consultation du tableau de bord
+2026-11-03 10:02:10 INFO 192.168.1.107 user_gabriel Mise à jour du ticket #627
+2026-11-03 10:02:34 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=266
+2026-11-03 10:02:41 INFO 192.168.1.105 user_emma Consultation du tableau de bord
+2026-11-03 10:03:21 INFO 192.168.1.110 user_julien Mise à jour du ticket #633
+2026-11-03 10:04:20 INFO 192.168.1.60 user_john Requête API GET /api/v1/commandes
+2026-11-03 10:04:42 INFO 192.168.1.104 user_david Consultation du tableau de bord
+2026-11-03 10:05:20 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 10:05:27 INFO 192.168.1.10 user_admin Ouverture du fichier projet_456.docx
+2026-11-03 10:06:34 INFO 192.168.1.113 user_marc Requête API GET /api/v1/commandes
+2026-11-03 10:06:47 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=335
+2026-11-03 10:07:15 INFO 192.168.1.101 user_alice Consultation du tableau de bord
+2026-11-03 10:07:21 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 10:07:34 INFO 192.168.1.102 user_bob Requête API GET /api/v1/commandes
+2026-11-03 10:07:41 INFO 192.168.1.112 user_lea Envoi d'un e-mail interne
+2026-11-03 10:09:31 INFO 192.168.1.106 user_fatou Ouverture du fichier projet_170.docx
+2026-11-03 10:09:34 INFO 192.168.1.118 user_rose Ouverture du fichier projet_424.docx
+2026-11-03 10:10:23 INFO 192.168.1.110 user_julien Requête API GET /api/v1/commandes
+2026-11-03 10:10:59 INFO 192.168.1.114 user_nina Requête API GET /api/v1/commandes
+2026-11-03 10:11:00 INFO 192.168.1.103 user_claire Consultation du tableau de bord
+2026-11-03 10:11:06 WARNING 192.168.1.116 user_paul Session expirée, reconnexion demandée
+2026-11-03 10:11:28 INFO 192.168.1.108 user_hugo Requête API GET /api/v1/commandes
+2026-11-03 10:11:28 INFO 192.168.1.121 user_ugo Téléchargement du fichier rapport_q3.pdf
+2026-11-03 10:11:42 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=38
+2026-11-03 10:11:51 INFO 192.168.1.104 user_david Ouverture du fichier projet_493.docx
+2026-11-03 10:11:53 INFO 192.168.1.107 user_gabriel Requête API GET /api/v1/commandes
+2026-11-03 10:12:34 INFO 192.168.1.124 user_zoe Envoi d'un e-mail interne
+2026-11-03 10:12:35 INFO 192.168.1.117 user_quentin Consultation du tableau de bord
+2026-11-03 10:13:28 INFO 192.168.1.122 user_victor Consultation du tableau de bord
+2026-11-03 10:13:44 INFO 192.168.1.60 user_john Ouverture du fichier projet_978.docx
+2026-11-03 10:14:09 INFO 192.168.1.109 user_ines Envoi d'un e-mail interne
+2026-11-03 10:15:16 INFO 192.168.1.120 user_theo Téléchargement du fichier rapport_q3.pdf
+2026-11-03 10:15:21 INFO 192.168.1.115 user_omar Envoi d'un e-mail interne
 2026-11-03 10:15:30 INFO 192.168.1.10 user_admin Connexion réussie
 2026-11-03 10:15:35 ERROR 10.0.0.50 user_john Échec d'authentification (mot de passe incorrect)
 2026-11-03 10:15:36 ERROR 10.0.0.50 user_john Échec d'authentification (mot de passe incorrect)
@@ -6,6 +357,789 @@
 ligne cassée
 2026-11-03 10:16:05 ERROR 10.0.0.50 user_john Échec d'authentification (mot de passe incorrect)
 2026-11-03 10:16:06 ERROR 10.0.0.50 user_john Échec d'authentification (mot de passe incorrect)
+2026-11-03 10:16:16 INFO 192.168.1.116 user_paul Ouverture du fichier projet_786.docx
+2026-11-03 10:16:29 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=6
+2026-11-03 10:16:32 INFO 192.168.1.10 user_admin Mise à jour du ticket #863
+2026-11-03 10:16:38 INFO 192.168.1.123 user_yasmine Requête API GET /api/v1/commandes
 2026-11-03 10:17:00 INFO 192.168.1.10 user_admin Connexion réussie
 2026-11-03 10:17:10 ERROR 192.168.1.20 user_bob Échec d'authentification (mot de passe incorrect)
 2026-11-03 10:17:11 INFO 192.168.1.20 user_bob Connexion réussie
+2026-11-03 10:18:13 INFO 192.168.1.107 user_gabriel Envoi d'un e-mail interne
+2026-11-03 10:18:42 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 10:19:33 INFO 192.168.1.105 user_emma Requête API GET /api/v1/commandes
+2026-11-03 10:19:38 INFO 192.168.1.112 user_lea Téléchargement du fichier rapport_q3.pdf
+2026-11-03 10:19:56 INFO 192.168.1.60 user_john Consultation du tableau de bord
+2026-11-03 10:20:17 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=380
+2026-11-03 10:20:23 INFO 192.168.1.114 user_nina Mise à jour du ticket #545
+2026-11-03 10:20:30 INFO 192.168.1.103 user_claire Consultation du tableau de bord
+2026-11-03 10:21:05 INFO 192.168.1.110 user_julien Requête API GET /api/v1/commandes
+2026-11-03 10:21:10 INFO 192.168.1.111 user_karim Requête API GET /api/v1/commandes
+2026-11-03 10:21:16 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 10:21:44 INFO 192.168.1.113 user_marc Envoi d'un e-mail interne
+2026-11-03 10:21:53 INFO 192.168.1.108 user_hugo Requête API GET /api/v1/commandes
+2026-11-03 10:22:45 INFO 192.168.1.109 user_ines Mise à jour du ticket #218
+2026-11-03 10:22:50 INFO 192.168.1.116 user_paul Ouverture du fichier projet_324.docx
+2026-11-03 10:23:17 INFO 192.168.1.104 user_david Ouverture du fichier projet_531.docx
+2026-11-03 10:23:26 INFO 192.168.1.101 user_alice Téléchargement du fichier rapport_q3.pdf
+2026-11-03 10:23:56 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=39
+2026-11-03 10:24:08 INFO 192.168.1.124 user_zoe Ouverture du fichier projet_269.docx
+2026-11-03 10:24:41 INFO 192.168.1.102 user_bob Consultation du tableau de bord
+2026-11-03 10:25:18 INFO 192.168.1.105 user_emma Téléchargement du fichier rapport_q3.pdf
+2026-11-03 10:26:28 INFO 192.168.1.117 user_quentin Mise à jour du ticket #799
+2026-11-03 10:26:33 INFO 192.168.1.121 user_ugo Ouverture du fichier projet_862.docx
+2026-11-03 10:26:45 INFO 192.168.1.118 user_rose Ouverture du fichier projet_926.docx
+2026-11-03 10:27:07 INFO 192.168.1.114 user_nina Requête API GET /api/v1/commandes
+2026-11-03 10:27:08 INFO 192.168.1.120 user_theo Envoi d'un e-mail interne
+2026-11-03 10:27:09 INFO 192.168.1.122 user_victor Envoi d'un e-mail interne
+2026-11-03 10:27:48 WARNING 192.168.1.106 user_fatou Session expirée, reconnexion demandée
+2026-11-03 10:28:25 INFO 192.168.1.103 user_claire Consultation du tableau de bord
+2026-11-03 10:28:39 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=221
+2026-11-03 10:29:58 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 10:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 10:30:15 INFO 192.168.1.102 user_bob Consultation du tableau de bord
+2026-11-03 10:30:17 INFO 192.168.1.10 user_admin Requête API GET /api/v1/commandes
+2026-11-03 10:30:54 INFO 192.168.1.123 user_yasmine Mise à jour du ticket #575
+2026-11-03 10:31:09 INFO 192.168.1.116 user_paul Ouverture du fichier projet_195.docx
+2026-11-03 10:31:26 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=119
+2026-11-03 10:31:49 INFO 192.168.1.113 user_marc Mise à jour du ticket #331
+2026-11-03 10:32:12 INFO 192.168.1.112 user_lea Requête API GET /api/v1/commandes
+2026-11-03 10:32:24 INFO 192.168.1.107 user_gabriel Mise à jour du ticket #197
+2026-11-03 10:33:16 INFO 192.168.1.122 user_victor Mise à jour du ticket #483
+2026-11-03 10:33:38 INFO 192.168.1.115 user_omar Ouverture du fichier projet_407.docx
+2026-11-03 10:33:50 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 10:34:07 INFO 192.168.1.110 user_julien Ouverture du fichier projet_834.docx
+2026-11-03 10:34:37 INFO 192.168.1.111 user_karim Mise à jour du ticket #654
+2026-11-03 10:35:00 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=24
+2026-11-03 10:35:22 INFO 192.168.1.60 user_john Téléchargement du fichier rapport_q3.pdf
+2026-11-03 10:36:01 INFO 192.168.1.102 user_bob Requête API GET /api/v1/commandes
+2026-11-03 10:37:10 INFO 192.168.1.117 user_quentin Envoi d'un e-mail interne
+2026-11-03 10:37:21 INFO 192.168.1.101 user_alice Téléchargement du fichier rapport_q3.pdf
+2026-11-03 10:37:29 INFO 192.168.1.120 user_theo Ouverture du fichier projet_421.docx
+2026-11-03 10:37:45 INFO 192.168.1.123 user_yasmine Consultation du tableau de bord
+2026-11-03 10:37:56 INFO 192.168.1.108 user_hugo Mise à jour du ticket #992
+2026-11-03 10:39:00 INFO 192.168.1.121 user_ugo Requête API GET /api/v1/commandes
+2026-11-03 10:39:19 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=315
+2026-11-03 10:39:29 INFO 192.168.1.105 user_emma Téléchargement du fichier rapport_q3.pdf
+2026-11-03 10:39:35 INFO 192.168.1.104 user_david Consultation du tableau de bord
+2026-11-03 10:39:51 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 10:40:03 INFO 192.168.1.107 user_gabriel Ouverture du fichier projet_324.docx
+2026-11-03 10:40:31 INFO 192.168.1.122 user_victor Requête API GET /api/v1/commandes
+2026-11-03 10:40:39 INFO 192.168.1.109 user_ines Consultation du tableau de bord
+2026-11-03 10:41:05 INFO 192.168.1.10 user_admin Consultation du tableau de bord
+2026-11-03 10:41:14 INFO 192.168.1.106 user_fatou Mise à jour du ticket #371
+2026-11-03 10:41:19 INFO 192.168.1.116 user_paul Envoi d'un e-mail interne
+2026-11-03 10:41:50 INFO 192.168.1.102 user_bob Envoi d'un e-mail interne
+2026-11-03 10:42:34 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 10:43:09 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=217
+2026-11-03 10:43:26 INFO 192.168.1.120 user_theo Envoi d'un e-mail interne
+2026-11-03 10:43:42 INFO 192.168.1.112 user_lea Requête API GET /api/v1/commandes
+2026-11-03 10:44:23 INFO 192.168.1.118 user_rose Téléchargement du fichier rapport_q3.pdf
+2026-11-03 10:44:57 INFO 192.168.1.114 user_nina Consultation du tableau de bord
+2026-11-03 10:45:37 INFO 192.168.1.111 user_karim Ouverture du fichier projet_502.docx
+2026-11-03 10:45:45 INFO 192.168.1.101 user_alice Ouverture du fichier projet_597.docx
+2026-11-03 10:45:54 INFO 192.168.1.117 user_quentin Consultation du tableau de bord
+2026-11-03 10:46:22 INFO 192.168.1.103 user_claire Ouverture du fichier projet_921.docx
+2026-11-03 10:46:37 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=54
+2026-11-03 10:47:06 INFO 192.168.1.110 user_julien Requête API GET /api/v1/commandes
+2026-11-03 10:47:22 INFO 192.168.1.60 user_john Consultation du tableau de bord
+2026-11-03 10:47:42 INFO 192.168.1.104 user_david Envoi d'un e-mail interne
+2026-11-03 10:47:44 INFO 192.168.1.122 user_victor Consultation du tableau de bord
+2026-11-03 10:48:07 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 10:48:36 INFO 192.168.1.113 user_marc Requête API GET /api/v1/commandes
+2026-11-03 10:50:16 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=97
+2026-11-03 10:50:44 INFO 192.168.1.115 user_omar Ouverture du fichier projet_311.docx
+2026-11-03 10:51:04 INFO 192.168.1.10 user_admin Ouverture du fichier projet_244.docx
+2026-11-03 10:51:56 INFO 192.168.1.108 user_hugo Envoi d'un e-mail interne
+2026-11-03 10:52:57 INFO 192.168.1.107 user_gabriel Consultation du tableau de bord
+2026-11-03 10:52:59 INFO 192.168.1.123 user_yasmine Envoi d'un e-mail interne
+2026-11-03 10:54:03 INFO 192.168.1.120 user_theo Consultation du tableau de bord
+2026-11-03 10:54:31 INFO 192.168.1.103 user_claire Requête API GET /api/v1/commandes
+2026-11-03 10:55:00 INFO 192.168.1.121 user_ugo Envoi d'un e-mail interne
+2026-11-03 10:55:15 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=352
+2026-11-03 10:55:28 INFO 192.168.1.105 user_emma Requête API GET /api/v1/commandes
+2026-11-03 10:55:35 INFO 192.168.1.116 user_paul Consultation du tableau de bord
+2026-11-03 10:56:10 INFO 192.168.1.110 user_julien Envoi d'un e-mail interne
+2026-11-03 10:56:16 INFO 192.168.1.112 user_lea Requête API GET /api/v1/commandes
+2026-11-03 10:56:46 INFO 192.168.1.124 user_zoe Envoi d'un e-mail interne
+2026-11-03 10:57:14 INFO 192.168.1.109 user_ines Requête API GET /api/v1/commandes
+2026-11-03 10:57:46 INFO 192.168.1.102 user_bob Consultation du tableau de bord
+2026-11-03 10:58:32 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 10:58:42 INFO 192.168.1.101 user_alice Envoi d'un e-mail interne
+2026-11-03 10:58:46 INFO 192.168.1.118 user_rose Consultation du tableau de bord
+2026-11-03 10:59:05 INFO 192.168.1.106 user_fatou Requête API GET /api/v1/commandes
+2026-11-03 10:59:17 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=142
+2026-11-03 10:59:27 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 10:59:42 INFO 192.168.1.60 user_john Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+2026-11-03 11:00:45 INFO 192.168.1.114 user_nina Consultation du tableau de bord
+2026-11-03 11:00:51 INFO 192.168.1.107 user_gabriel Requête API GET /api/v1/commandes
+2026-11-03 11:02:04 WARNING 192.168.1.119 user_sami Session expirée, reconnexion demandée
+2026-11-03 11:02:15 INFO 192.168.1.105 user_emma Consultation du tableau de bord
+2026-11-03 11:02:19 INFO 192.168.1.113 user_marc Ouverture du fichier projet_780.docx
+2026-11-03 11:02:23 INFO 192.168.1.121 user_ugo Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:02:26 INFO 192.168.1.117 user_quentin Requête API GET /api/v1/commandes
+2026-11-03 11:02:52 INFO 192.168.1.123 user_yasmine Envoi d'un e-mail interne
+2026-11-03 11:03:30 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=389
+2026-11-03 11:03:47 INFO 192.168.1.111 user_karim Envoi d'un e-mail interne
+2026-11-03 11:04:11 INFO 192.168.1.109 user_ines Consultation du tableau de bord
+2026-11-03 11:04:42 INFO 192.168.1.122 user_victor Mise à jour du ticket #634
+2026-11-03 11:04:56 INFO 192.168.1.104 user_david Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:05:08 INFO 192.168.1.112 user_lea Mise à jour du ticket #554
+2026-11-03 11:06:07 INFO 192.168.1.120 user_theo Mise à jour du ticket #630
+2026-11-03 11:06:28 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=262
+2026-11-03 11:06:30 INFO 192.168.1.110 user_julien Envoi d'un e-mail interne
+2026-11-03 11:07:04 INFO 192.168.1.10 user_admin Requête API GET /api/v1/commandes
+2026-11-03 11:07:27 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 11:07:41 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 11:08:09 INFO 192.168.1.103 user_claire Ouverture du fichier projet_702.docx
+2026-11-03 11:08:30 INFO 192.168.1.116 user_paul Envoi d'un e-mail interne
+2026-11-03 11:09:13 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=374
+2026-11-03 11:09:24 INFO 192.168.1.124 user_zoe Requête API GET /api/v1/commandes
+2026-11-03 11:09:37 INFO 192.168.1.106 user_fatou Envoi d'un e-mail interne
+2026-11-03 11:10:18 INFO 192.168.1.111 user_karim Envoi d'un e-mail interne
+2026-11-03 11:11:17 INFO 192.168.1.112 user_lea Mise à jour du ticket #380
+2026-11-03 11:12:11 INFO 192.168.1.101 user_alice Mise à jour du ticket #671
+2026-11-03 11:13:04 INFO 192.168.1.123 user_yasmine Mise à jour du ticket #145
+2026-11-03 11:13:37 WARNING 192.168.1.120 user_theo Session expirée, reconnexion demandée
+2026-11-03 11:13:37 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=391
+2026-11-03 11:13:53 INFO 192.168.1.105 user_emma Ouverture du fichier projet_367.docx
+2026-11-03 11:14:14 INFO 192.168.1.103 user_claire Ouverture du fichier projet_422.docx
+2026-11-03 11:14:20 INFO 192.168.1.102 user_bob Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:14:43 INFO 192.168.1.119 user_sami Requête API GET /api/v1/commandes
+2026-11-03 11:15:31 INFO 192.168.1.60 user_john Envoi d'un e-mail interne
+2026-11-03 11:15:32 INFO 192.168.1.107 user_gabriel Envoi d'un e-mail interne
+2026-11-03 11:15:45 INFO 192.168.1.110 user_julien Requête API GET /api/v1/commandes
+2026-11-03 11:15:50 INFO 192.168.1.116 user_paul Consultation du tableau de bord
+2026-11-03 11:16:17 INFO 192.168.1.114 user_nina Ouverture du fichier projet_537.docx
+2026-11-03 11:16:20 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 11:16:23 INFO 192.168.1.118 user_rose Ouverture du fichier projet_181.docx
+2026-11-03 11:16:34 INFO 192.168.1.109 user_ines Consultation du tableau de bord
+2026-11-03 11:17:20 INFO 192.168.1.10 user_admin Consultation du tableau de bord
+2026-11-03 11:17:36 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=196
+2026-11-03 11:17:48 INFO 192.168.1.113 user_marc Envoi d'un e-mail interne
+2026-11-03 11:18:20 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 11:19:07 INFO 192.168.1.117 user_quentin Envoi d'un e-mail interne
+2026-11-03 11:19:14 INFO 192.168.1.121 user_ugo Consultation du tableau de bord
+2026-11-03 11:19:17 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 11:19:24 INFO 192.168.1.104 user_david Ouverture du fichier projet_361.docx
+2026-11-03 11:20:16 INFO 192.168.1.106 user_fatou Ouverture du fichier projet_841.docx
+2026-11-03 11:21:02 INFO 192.168.1.122 user_victor Requête API GET /api/v1/commandes
+2026-11-03 11:21:58 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=273
+2026-11-03 11:21:59 INFO 192.168.1.103 user_claire Ouverture du fichier projet_164.docx
+2026-11-03 11:22:05 INFO 192.168.1.109 user_ines Envoi d'un e-mail interne
+2026-11-03 11:22:13 INFO 192.168.1.123 user_yasmine Envoi d'un e-mail interne
+2026-11-03 11:23:00 INFO 192.168.1.115 user_omar Envoi d'un e-mail interne
+2026-11-03 11:23:46 INFO 192.168.1.112 user_lea Mise à jour du ticket #845
+2026-11-03 11:23:58 INFO 192.168.1.110 user_julien Mise à jour du ticket #702
+2026-11-03 11:24:01 INFO 192.168.1.120 user_theo Requête API GET /api/v1/commandes
+2026-11-03 11:24:10 INFO 192.168.1.105 user_emma Consultation du tableau de bord
+2026-11-03 11:24:54 INFO 192.168.1.108 user_hugo Envoi d'un e-mail interne
+2026-11-03 11:24:56 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=254
+2026-11-03 11:25:10 INFO 192.168.1.117 user_quentin Requête API GET /api/v1/commandes
+2026-11-03 11:26:30 INFO 192.168.1.121 user_ugo Consultation du tableau de bord
+2026-11-03 11:26:55 INFO 192.168.1.104 user_david Ouverture du fichier projet_116.docx
+2026-11-03 11:27:13 INFO 192.168.1.103 user_claire Envoi d'un e-mail interne
+2026-11-03 11:27:58 INFO 192.168.1.124 user_zoe Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:28:03 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=354
+2026-11-03 11:28:30 INFO 192.168.1.101 user_alice Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:28:37 INFO 192.168.1.10 user_admin Ouverture du fichier projet_532.docx
+2026-11-03 11:28:47 INFO 192.168.1.113 user_marc Mise à jour du ticket #638
+2026-11-03 11:29:14 INFO 192.168.1.118 user_rose Consultation du tableau de bord
+2026-11-03 11:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 11:30:02 ERROR 203.0.113.12 user_admin Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:06 ERROR 203.0.113.12 user_alice Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:12 ERROR 203.0.113.12 user_bob Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:15 INFO 192.168.1.116 user_paul Ouverture du fichier projet_222.docx
+2026-11-03 11:30:18 ERROR 203.0.113.12 user_claire Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:21 INFO 192.168.1.102 user_bob Envoi d'un e-mail interne
+2026-11-03 11:30:22 ERROR 203.0.113.12 user_david Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:25 ERROR 203.0.113.12 user_emma Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:27 ERROR 203.0.113.12 user_fatou Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:31 ERROR 203.0.113.12 user_gabriel Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:34 ERROR 203.0.113.12 user_hugo Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:37 ERROR 203.0.113.12 user_ines Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:42 ERROR 203.0.113.12 user_julien Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:45 ERROR 203.0.113.12 user_karim Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:48 ERROR 203.0.113.12 user_lea Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:53 ERROR 203.0.113.12 user_marc Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:30:59 ERROR 203.0.113.12 user_nina Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:04 ERROR 203.0.113.12 user_omar Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:10 ERROR 203.0.113.12 user_paul Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:14 ERROR 203.0.113.12 user_quentin Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:16 ERROR 203.0.113.12 user_rose Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:21 ERROR 203.0.113.12 user_sami Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:27 ERROR 203.0.113.12 user_theo Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:31 ERROR 203.0.113.12 user_ugo Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:35 ERROR 203.0.113.12 user_victor Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:38 ERROR 203.0.113.12 user_yasmine Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:42 ERROR 203.0.113.12 user_zoe Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:44 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=358
+2026-11-03 11:31:46 INFO 192.168.1.114 user_nina Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:31:47 ERROR 203.0.113.12 user_john Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:31:51 ERROR 203.0.113.12 user_guest Échec d'authentification (mot de passe incorrect)
+2026-11-03 11:32:09 INFO 192.168.1.107 user_gabriel Requête API GET /api/v1/commandes
+2026-11-03 11:32:33 INFO 192.168.1.123 user_yasmine Envoi d'un e-mail interne
+2026-11-03 11:32:50 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 11:32:52 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 11:33:08 INFO 192.168.1.60 user_john Mise à jour du ticket #147
+2026-11-03 11:33:21 INFO 192.168.1.120 user_theo Envoi d'un e-mail interne
+2026-11-03 11:33:50 INFO 192.168.1.112 user_lea Ouverture du fichier projet_857.docx
+2026-11-03 11:34:22 INFO 192.168.1.122 user_victor Mise à jour du ticket #908
+2026-11-03 11:35:09 INFO 192.168.1.10 user_admin Envoi d'un e-mail interne
+2026-11-03 11:35:53 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=205
+2026-11-03 11:36:21 INFO 192.168.1.117 user_quentin Consultation du tableau de bord
+2026-11-03 11:36:28 INFO 192.168.1.106 user_fatou Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:36:36 INFO 192.168.1.103 user_claire Envoi d'un e-mail interne
+2026-11-03 11:36:38 INFO 192.168.1.104 user_david Envoi d'un e-mail interne
+2026-11-03 11:37:05 INFO 192.168.1.110 user_julien Requête API GET /api/v1/commandes
+2026-11-03 11:37:32 INFO 192.168.1.113 user_marc Consultation du tableau de bord
+2026-11-03 11:37:54 INFO 192.168.1.124 user_zoe Ouverture du fichier projet_757.docx
+2026-11-03 11:38:08 INFO 192.168.1.109 user_ines Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:38:27 INFO 192.168.1.101 user_alice Ouverture du fichier projet_931.docx
+2026-11-03 11:38:36 INFO 192.168.1.60 user_john Envoi d'un e-mail interne
+2026-11-03 11:38:53 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 11:38:59 INFO 192.168.1.107 user_gabriel Consultation du tableau de bord
+2026-11-03 11:39:32 INFO 192.168.1.115 user_omar Requête API GET /api/v1/commandes
+2026-11-03 11:39:38 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=40
+2026-11-03 11:39:43 INFO 192.168.1.123 user_yasmine Mise à jour du ticket #498
+2026-11-03 11:40:28 INFO 192.168.1.105 user_emma Mise à jour du ticket #266
+2026-11-03 11:40:42 INFO 192.168.1.120 user_theo Ouverture du fichier projet_566.docx
+2026-11-03 11:40:45 INFO 192.168.1.114 user_nina Mise à jour du ticket #719
+2026-11-03 11:41:32 INFO 192.168.1.121 user_ugo Envoi d'un e-mail interne
+2026-11-03 11:41:54 INFO 192.168.1.116 user_paul Ouverture du fichier projet_762.docx
+2026-11-03 11:42:34 INFO 192.168.1.103 user_claire Consultation du tableau de bord
+2026-11-03 11:42:51 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=76
+2026-11-03 11:43:37 INFO 192.168.1.111 user_karim Envoi d'un e-mail interne
+2026-11-03 11:44:10 INFO 192.168.1.102 user_bob Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:44:44 INFO 192.168.1.107 user_gabriel Consultation du tableau de bord
+2026-11-03 11:45:07 INFO 192.168.1.101 user_alice Envoi d'un e-mail interne
+2026-11-03 11:45:24 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=95
+2026-11-03 11:46:08 INFO 192.168.1.104 user_david Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:46:49 INFO 192.168.1.106 user_fatou Consultation du tableau de bord
+2026-11-03 11:47:26 INFO 192.168.1.118 user_rose Consultation du tableau de bord
+2026-11-03 11:47:43 INFO 192.168.1.109 user_ines Ouverture du fichier projet_473.docx
+2026-11-03 11:48:27 INFO 192.168.1.122 user_victor Envoi d'un e-mail interne
+2026-11-03 11:48:30 INFO 192.168.1.108 user_hugo Mise à jour du ticket #833
+2026-11-03 11:49:26 INFO 192.168.1.112 user_lea Envoi d'un e-mail interne
+2026-11-03 11:49:31 INFO 192.168.1.121 user_ugo Consultation du tableau de bord
+2026-11-03 11:49:36 INFO 192.168.1.10 user_admin Envoi d'un e-mail interne
+2026-11-03 11:49:51 INFO 192.168.1.113 user_marc Ouverture du fichier projet_472.docx
+2026-11-03 11:49:57 INFO 192.168.1.119 user_sami Envoi d'un e-mail interne
+2026-11-03 11:50:02 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=138
+2026-11-03 11:50:27 INFO 192.168.1.105 user_emma Ouverture du fichier projet_392.docx
+2026-11-03 11:50:49 INFO 192.168.1.117 user_quentin Requête API GET /api/v1/commandes
+2026-11-03 11:51:07 INFO 192.168.1.110 user_julien Consultation du tableau de bord
+2026-11-03 11:51:54 INFO 192.168.1.102 user_bob Requête API GET /api/v1/commandes
+2026-11-03 11:52:51 INFO 192.168.1.103 user_claire Consultation du tableau de bord
+2026-11-03 11:53:12 WARNING 192.168.1.124 user_zoe Session expirée, reconnexion demandée
+2026-11-03 11:54:14 INFO 192.168.1.122 user_victor Ouverture du fichier projet_112.docx
+2026-11-03 11:54:41 INFO 192.168.1.114 user_nina Consultation du tableau de bord
+2026-11-03 11:54:52 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=173
+2026-11-03 11:54:56 INFO 192.168.1.116 user_paul Ouverture du fichier projet_292.docx
+2026-11-03 11:55:20 INFO 192.168.1.115 user_omar Requête API GET /api/v1/commandes
+2026-11-03 11:55:45 INFO 192.168.1.60 user_john Envoi d'un e-mail interne
+2026-11-03 11:56:17 INFO 192.168.1.123 user_yasmine Téléchargement du fichier rapport_q3.pdf
+2026-11-03 11:56:44 INFO 192.168.1.119 user_sami Ouverture du fichier projet_344.docx
+2026-11-03 11:57:22 WARNING 192.168.1.120 user_theo Quota de stockage personnel à 85 %
+2026-11-03 11:57:54 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=343
+2026-11-03 11:58:29 WARNING 192.168.1.107 user_gabriel Session expirée, reconnexion demandée
+2026-11-03 11:58:54 INFO 192.168.1.101 user_alice Ouverture du fichier projet_287.docx
+2026-11-03 11:59:00 INFO 192.168.1.113 user_marc Envoi d'un e-mail interne
+2026-11-03 11:59:30 INFO 192.168.1.109 user_ines Consultation du tableau de bord
+2026-11-03 11:59:43 INFO 192.168.1.106 user_fatou Consultation du tableau de bord
+2026-11-03 11:59:46 INFO 192.168.1.112 user_lea Mise à jour du ticket #204
+2026-11-03 11:59:48 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 12:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+2026-11-03 12:00:24 INFO 192.168.1.121 user_ugo Envoi d'un e-mail interne
+2026-11-03 12:01:32 INFO 192.168.1.105 user_emma Consultation du tableau de bord
+2026-11-03 12:01:49 INFO 192.168.1.104 user_david Requête API GET /api/v1/commandes
+2026-11-03 12:01:49 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=284
+2026-11-03 12:01:50 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 12:01:51 INFO 192.168.1.10 user_admin Envoi d'un e-mail interne
+2026-11-03 12:02:29 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 12:02:40 INFO 192.168.1.110 user_julien Requête API GET /api/v1/commandes
+2026-11-03 12:02:41 INFO 192.168.1.117 user_quentin Envoi d'un e-mail interne
+#### buffer_overflow ####
+2026-11-03 12:03:03 INFO 192.168.1.118 user_rose Envoi d'un e-mail interne
+2026-11-03 12:03:33 INFO 192.168.1.102 user_bob Ouverture du fichier projet_645.docx
+2026-11-03 12:04:00 INFO 192.168.1.114 user_nina Consultation du tableau de bord
+2026-11-03 12:04:24 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=81
+2026-11-03 12:05:06 INFO 192.168.1.120 user_theo Ouverture du fichier projet_329.docx
+2026-11-03 12:05:07 INFO 192.168.1.111 user_karim Ouverture du fichier projet_865.docx
+2026-11-03 12:05:22 INFO 192.168.1.122 user_victor Ouverture du fichier projet_275.docx
+2026-11-03 12:05:36 INFO 192.168.1.60 user_john Envoi d'un e-mail interne
+2026-11-03 12:05:41 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 12:06:06 INFO 192.168.1.121 user_ugo Consultation du tableau de bord
+2026-11-03 12:07:04 INFO 192.168.1.123 user_yasmine Ouverture du fichier projet_706.docx
+2026-11-03 12:07:25 INFO 192.168.1.103 user_claire Requête API GET /api/v1/commandes
+2026-11-03 12:07:48 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 12:08:28 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=321
+2026-11-03 12:09:03 INFO 192.168.1.117 user_quentin Requête API GET /api/v1/commandes
+2026-11-03 12:09:45 WARNING 192.168.1.105 user_emma Session expirée, reconnexion demandée
+2026-11-03 12:09:52 INFO 192.168.1.104 user_david Envoi d'un e-mail interne
+2026-11-03 12:10:04 INFO 192.168.1.113 user_marc Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:10:39 INFO 192.168.1.106 user_fatou Mise à jour du ticket #458
+2026-11-03 12:11:09 INFO 192.168.1.101 user_alice Mise à jour du ticket #590
+2026-11-03 12:11:23 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 12:12:21 INFO 192.168.1.109 user_ines Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:12:23 INFO 192.168.1.108 user_hugo Ouverture du fichier projet_766.docx
+2026-11-03 12:12:30 INFO 192.168.1.60 user_john Consultation du tableau de bord
+2026-11-03 12:12:54 INFO 192.168.1.116 user_paul Consultation du tableau de bord
+2026-11-03 12:12:57 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=391
+2026-11-03 12:13:17 INFO 192.168.1.114 user_nina Envoi d'un e-mail interne
+2026-11-03 12:13:37 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 12:14:24 INFO 192.168.1.117 user_quentin Envoi d'un e-mail interne
+2026-11-03 12:14:42 INFO 192.168.1.107 user_gabriel Requête API GET /api/v1/commandes
+2026-11-03 12:14:44 INFO 192.168.1.121 user_ugo Envoi d'un e-mail interne
+2026-11-03 12:14:54 INFO 192.168.1.105 user_emma Mise à jour du ticket #763
+2026-11-03 12:15:13 INFO 192.168.1.112 user_lea Envoi d'un e-mail interne
+2026-11-03 12:15:15 INFO 192.168.1.122 user_victor Mise à jour du ticket #632
+2026-11-03 12:15:33 INFO 192.168.1.113 user_marc Consultation du tableau de bord
+2026-11-03 12:15:36 INFO 192.168.1.110 user_julien Mise à jour du ticket #401
+2026-11-03 12:15:37 INFO 192.168.1.102 user_bob Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:15:48 INFO 192.168.1.118 user_rose Consultation du tableau de bord
+2026-11-03 12:15:58 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 12:17:05 INFO 192.168.1.10 user_admin Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:17:14 INFO 192.168.1.101 user_alice Requête API GET /api/v1/commandes
+2026-11-03 12:17:20 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=274
+2026-11-03 12:18:10 INFO 192.168.1.115 user_omar Mise à jour du ticket #173
+2026-11-03 12:18:23 INFO 192.168.1.103 user_claire Ouverture du fichier projet_566.docx
+2026-11-03 12:18:34 INFO 192.168.1.123 user_yasmine Ouverture du fichier projet_518.docx
+2026-11-03 12:18:35 INFO 192.168.1.60 user_john Mise à jour du ticket #481
+2026-11-03 12:20:06 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=249
+2026-11-03 12:20:17 INFO 192.168.1.117 user_quentin Requête API GET /api/v1/commandes
+2026-11-03 12:22:38 INFO 192.168.1.106 user_fatou Mise à jour du ticket #704
+2026-11-03 12:22:53 WARNING 192.168.1.120 user_theo Quota de stockage personnel à 85 %
+2026-11-03 12:22:57 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 12:23:23 INFO 192.168.1.109 user_ines Envoi d'un e-mail interne
+2026-11-03 12:23:32 INFO 192.168.1.113 user_marc Envoi d'un e-mail interne
+2026-11-03 12:23:38 INFO 192.168.1.104 user_david Mise à jour du ticket #448
+2026-11-03 12:23:51 WARNING 192.168.1.112 user_lea Quota de stockage personnel à 85 %
+2026-11-03 12:24:04 INFO 192.168.1.108 user_hugo Envoi d'un e-mail interne
+2026-11-03 12:24:12 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=265
+2026-11-03 12:24:42 INFO 192.168.1.110 user_julien Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:25:04 INFO 192.168.1.119 user_sami Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:25:20 INFO 192.168.1.114 user_nina Requête API GET /api/v1/commandes
+2026-11-03 12:25:37 INFO 192.168.1.107 user_gabriel Ouverture du fichier projet_591.docx
+2026-11-03 12:25:49 INFO 192.168.1.102 user_bob Consultation du tableau de bord
+2026-11-03 12:25:59 INFO 192.168.1.116 user_paul Consultation du tableau de bord
+2026-11-03 12:28:05 INFO 192.168.1.105 user_emma Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:28:26 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 12:28:33 INFO 192.168.1.101 user_alice Consultation du tableau de bord
+2026-11-03 12:28:53 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=253
+2026-11-03 12:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 12:30:13 INFO 192.168.1.109 user_ines Mise à jour du ticket #673
+2026-11-03 12:30:28 INFO 192.168.1.120 user_theo Envoi d'un e-mail interne
+2026-11-03 12:30:53 INFO 192.168.1.60 user_john Consultation du tableau de bord
+2026-11-03 12:31:02 INFO 192.168.1.10 user_admin Ouverture du fichier projet_530.docx
+2026-11-03 12:31:30 INFO 192.168.1.121 user_ugo Requête API GET /api/v1/commandes
+2026-11-03 12:31:59 INFO 192.168.1.122 user_victor Ouverture du fichier projet_795.docx
+2026-11-03 12:33:05 INFO 192.168.1.118 user_rose Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:33:13 INFO 192.168.1.115 user_omar Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:33:20 INFO 192.168.1.117 user_quentin Consultation du tableau de bord
+2026-11-03 12:33:33 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=130
+2026-11-03 12:33:44 INFO 192.168.1.103 user_claire Requête API GET /api/v1/commandes
+2026-11-03 12:34:08 INFO 192.168.1.106 user_fatou Consultation du tableau de bord
+2026-11-03 12:34:15 INFO 192.168.1.110 user_julien Mise à jour du ticket #984
+2026-11-03 12:34:46 INFO 192.168.1.114 user_nina Consultation du tableau de bord
+2026-11-03 12:34:58 INFO 192.168.1.107 user_gabriel Envoi d'un e-mail interne
+2026-11-03 12:35:16 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 12:35:18 INFO 192.168.1.102 user_bob Envoi d'un e-mail interne
+2026-11-03 12:35:58 INFO 192.168.1.123 user_yasmine Ouverture du fichier projet_159.docx
+2026-11-03 12:36:36 WARNING 192.168.1.113 user_marc Quota de stockage personnel à 85 %
+2026-11-03 12:36:46 INFO 192.168.1.111 user_karim Mise à jour du ticket #942
+2026-11-03 12:37:07 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 12:38:16 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 12:38:29 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=295
+2026-11-03 12:39:00 WARNING 192.168.1.109 user_ines Session expirée, reconnexion demandée
+2026-11-03 12:39:26 INFO 192.168.1.104 user_david Envoi d'un e-mail interne
+2026-11-03 12:39:34 INFO 192.168.1.122 user_victor Ouverture du fichier projet_874.docx
+2026-11-03 12:40:19 INFO 192.168.1.119 user_sami Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:40:34 INFO 192.168.1.101 user_alice Consultation du tableau de bord
+2026-11-03 12:41:00 WARNING 192.168.1.112 user_lea Session expirée, reconnexion demandée
+2026-11-03 12:41:08 INFO 192.168.1.116 user_paul Consultation du tableau de bord
+2026-11-03 12:42:12 INFO 192.168.1.121 user_ugo Consultation du tableau de bord
+2026-11-03 12:43:29 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=207
+2026-11-03 12:44:14 INFO 192.168.1.107 user_gabriel Consultation du tableau de bord
+2026-11-03 12:44:50 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 12:45:14 INFO 192.168.1.120 user_theo Consultation du tableau de bord
+2026-11-03 12:45:39 INFO 192.168.1.10 user_admin Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:46:15 INFO 192.168.1.105 user_emma Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:46:24 INFO 192.168.1.117 user_quentin Envoi d'un e-mail interne
+2026-11-03 12:46:29 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=251
+2026-11-03 12:47:08 INFO 192.168.1.101 user_alice Consultation du tableau de bord
+2026-11-03 12:47:23 INFO 192.168.1.102 user_bob Ouverture du fichier projet_281.docx
+2026-11-03 12:47:31 INFO 192.168.1.60 user_john Consultation du tableau de bord
+2026-11-03 12:48:09 INFO 192.168.1.119 user_sami Ouverture du fichier projet_873.docx
+2026-11-03 12:49:01 INFO 192.168.1.113 user_marc Envoi d'un e-mail interne
+2026-11-03 12:49:13 INFO 192.168.1.103 user_claire Consultation du tableau de bord
+2026-11-03 12:49:21 INFO 192.168.1.121 user_ugo Envoi d'un e-mail interne
+2026-11-03 12:49:29 INFO 192.168.1.123 user_yasmine Envoi d'un e-mail interne
+2026-11-03 12:49:50 INFO 192.168.1.112 user_lea Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:49:51 INFO 192.168.1.104 user_david Consultation du tableau de bord
+2026-11-03 12:49:51 INFO 192.168.1.111 user_karim Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:49:55 INFO 192.168.1.118 user_rose Consultation du tableau de bord
+2026-11-03 12:50:26 INFO 192.168.1.109 user_ines Requête API GET /api/v1/commandes
+2026-11-03 12:50:56 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=277
+2026-11-03 12:51:30 INFO 192.168.1.107 user_gabriel Consultation du tableau de bord
+2026-11-03 12:51:47 INFO 192.168.1.110 user_julien Requête API GET /api/v1/commandes
+2026-11-03 12:51:48 INFO 192.168.1.106 user_fatou Envoi d'un e-mail interne
+2026-11-03 12:52:11 INFO 192.168.1.114 user_nina Requête API GET /api/v1/commandes
+2026-11-03 12:52:11 INFO 192.168.1.122 user_victor Envoi d'un e-mail interne
+2026-11-03 12:52:40 INFO 192.168.1.108 user_hugo Requête API GET /api/v1/commandes
+2026-11-03 12:54:32 INFO 192.168.1.113 user_marc Envoi d'un e-mail interne
+2026-11-03 12:54:33 INFO 192.168.1.124 user_zoe Envoi d'un e-mail interne
+2026-11-03 12:54:54 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=163
+2026-11-03 12:55:02 INFO 192.168.1.104 user_david Requête API GET /api/v1/commandes
+2026-11-03 12:55:14 INFO 192.168.1.123 user_yasmine Requête API GET /api/v1/commandes
+2026-11-03 12:55:15 INFO 192.168.1.116 user_paul Consultation du tableau de bord
+2026-11-03 12:55:53 INFO 192.168.1.60 user_john Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:56:15 INFO 192.168.1.109 user_ines Téléchargement du fichier rapport_q3.pdf
+2026-11-03 12:57:56 INFO 192.168.1.102 user_bob Envoi d'un e-mail interne
+2026-11-03 12:58:23 INFO 192.168.1.122 user_victor Requête API GET /api/v1/commandes
+2026-11-03 12:58:58 INFO 192.168.1.106 user_fatou Envoi d'un e-mail interne
+2026-11-03 12:59:24 INFO 192.168.1.10 user_admin Envoi d'un e-mail interne
+2026-11-03 12:59:25 INFO 192.168.1.115 user_omar Requête API GET /api/v1/commandes
+2026-11-03 12:59:29 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=174
+2026-11-03 12:59:36 INFO 192.168.1.103 user_claire Requête API GET /api/v1/commandes
+2026-11-03 12:59:37 INFO 192.168.1.118 user_rose Mise à jour du ticket #896
+2026-11-03 13:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+2026-11-03 13:00:23 INFO 192.168.1.112 user_lea Consultation du tableau de bord
+2026-11-03 13:00:25 INFO 192.168.1.105 user_emma Consultation du tableau de bord
+2026-11-03 13:00:40 INFO 192.168.1.120 user_theo Mise à jour du ticket #278
+2026-11-03 13:00:42 INFO 192.168.1.119 user_sami Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:01:05 INFO 192.168.1.121 user_ugo Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:01:27 INFO 192.168.1.101 user_alice Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:01:31 INFO 192.168.1.113 user_marc Consultation du tableau de bord
+2026-11-03 13:02:24 INFO 192.168.1.117 user_quentin Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:02:44 INFO 192.168.1.107 user_gabriel Ouverture du fichier projet_873.docx
+2026-11-03 13:03:17 INFO 192.168.1.114 user_nina Mise à jour du ticket #416
+2026-11-03 13:03:44 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=220
+2026-11-03 13:04:58 INFO 192.168.1.102 user_bob Envoi d'un e-mail interne
+2026-11-03 13:05:11 ERROR 91.240.118.172 anonymous Requête suspecte : injection SQL détectée sur /login (' OR '1'='1)
+2026-11-03 13:05:30 ERROR 91.240.118.172 anonymous Requête suspecte : injection SQL détectée sur /login (admin'--)
+2026-11-03 13:05:33 ERROR 91.240.118.172 anonymous Requête suspecte : injection SQL détectée sur /login (1; DROP TABLE users)
+2026-11-03 13:05:46 ERROR 91.240.118.172 anonymous Requête suspecte : injection SQL détectée sur /login (' UNION SELECT password FROM users--)
+2026-11-03 13:05:55 INFO 192.168.1.105 user_emma Consultation du tableau de bord
+2026-11-03 13:05:55 INFO 192.168.1.120 user_theo Envoi d'un e-mail interne
+2026-11-03 13:05:57 ERROR 91.240.118.172 anonymous Requête suspecte : injection SQL détectée sur /login (1' AND SLEEP(5)--)
+2026-11-03 13:05:58 INFO 192.168.1.106 user_fatou Ouverture du fichier projet_961.docx
+2026-11-03 13:06:08 INFO 192.168.1.116 user_paul Mise à jour du ticket #331
+2026-11-03 13:06:16 ERROR 91.240.118.172 anonymous Requête suspecte : injection SQL détectée sur /login ('; EXEC xp_cmdshell('dir')--)
+2026-11-03 13:06:16 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=384
+2026-11-03 13:06:34 INFO 192.168.1.111 user_karim Mise à jour du ticket #279
+2026-11-03 13:06:46 WARNING 91.240.118.172 anonymous Pare-feu : IP temporairement bloquée
+2026-11-03 13:07:03 INFO 192.168.1.110 user_julien Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:08:03 INFO 192.168.1.104 user_david Consultation du tableau de bord
+2026-11-03 13:08:15 INFO 192.168.1.124 user_zoe Envoi d'un e-mail interne
+2026-11-03 13:09:18 INFO 192.168.1.112 user_lea Ouverture du fichier projet_715.docx
+2026-11-03 13:10:00 INFO 192.168.1.123 user_yasmine Envoi d'un e-mail interne
+2026-11-03 13:10:06 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 13:10:21 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=185
+2026-11-03 13:10:48 INFO 192.168.1.109 user_ines Ouverture du fichier projet_360.docx
+2026-11-03 13:11:33 INFO 192.168.1.121 user_ugo Consultation du tableau de bord
+2026-11-03 13:11:54 INFO 192.168.1.117 user_quentin Consultation du tableau de bord
+2026-11-03 13:12:29 INFO 192.168.1.103 user_claire Envoi d'un e-mail interne
+2026-11-03 13:12:32 INFO 192.168.1.118 user_rose Ouverture du fichier projet_928.docx
+2026-11-03 13:12:48 INFO 192.168.1.114 user_nina Ouverture du fichier projet_993.docx
+2026-11-03 13:13:03 INFO 192.168.1.119 user_sami Envoi d'un e-mail interne
+2026-11-03 13:13:12 INFO 192.168.1.120 user_theo Requête API GET /api/v1/commandes
+2026-11-03 13:13:19 INFO 192.168.1.60 user_john Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:13:23 INFO 192.168.1.105 user_emma Consultation du tableau de bord
+2026-11-03 13:13:51 INFO 192.168.1.122 user_victor Mise à jour du ticket #969
+2026-11-03 13:14:05 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=329
+2026-11-03 13:14:13 INFO 192.168.1.10 user_admin Consultation du tableau de bord
+2026-11-03 13:14:19 INFO 192.168.1.113 user_marc Requête API GET /api/v1/commandes
+2026-11-03 13:14:38 INFO 192.168.1.102 user_bob Mise à jour du ticket #968
+2026-11-03 13:15:55 WARNING 192.168.1.124 user_zoe Session expirée, reconnexion demandée
+2026-11-03 13:16:51 INFO 192.168.1.101 user_alice Mise à jour du ticket #353
+2026-11-03 13:17:33 INFO 192.168.1.115 user_omar Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:18:05 INFO 192.168.1.123 user_yasmine Consultation du tableau de bord
+2026-11-03 13:18:33 INFO 192.168.1.106 user_fatou Ouverture du fichier projet_658.docx
+2026-11-03 13:18:40 INFO 192.168.1.118 user_rose Mise à jour du ticket #637
+2026-11-03 13:18:50 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=98
+2026-11-03 13:19:31 INFO 192.168.1.103 user_claire Requête API GET /api/v1/commandes
+2026-11-03 13:20:00 INFO 192.168.1.111 user_karim Envoi d'un e-mail interne
+2026-11-03 13:20:01 INFO 192.168.1.112 user_lea Requête API GET /api/v1/commandes
+2026-11-03 13:20:03 INFO 192.168.1.10 user_admin Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:20:44 INFO 192.168.1.117 user_quentin Requête API GET /api/v1/commandes
+2026-11-03 13:20:50 INFO 192.168.1.120 user_theo Requête API GET /api/v1/commandes
+2026-11-03 13:21:06 INFO 192.168.1.110 user_julien Consultation du tableau de bord
+2026-11-03 13:23:05 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=251
+2026-11-03 13:23:17 INFO 192.168.1.102 user_bob Ouverture du fichier projet_195.docx
+2026-11-03 13:23:24 INFO 192.168.1.116 user_paul Ouverture du fichier projet_750.docx
+2026-11-03 13:23:54 INFO 192.168.1.101 user_alice Requête API GET /api/v1/commandes
+2026-11-03 13:23:58 INFO 192.168.1.60 user_john Mise à jour du ticket #897
+2026-11-03 13:24:02 INFO 192.168.1.119 user_sami Consultation du tableau de bord
+2026-11-03 13:24:38 INFO 192.168.1.104 user_david Envoi d'un e-mail interne
+2026-11-03 13:25:01 INFO 192.168.1.111 user_karim Mise à jour du ticket #191
+2026-11-03 13:25:50 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=277
+2026-11-03 13:26:18 INFO 192.168.1.108 user_hugo Requête API GET /api/v1/commandes
+2026-11-03 13:27:10 INFO 192.168.1.105 user_emma Requête API GET /api/v1/commandes
+2026-11-03 13:27:26 INFO 192.168.1.109 user_ines Consultation du tableau de bord
+2026-11-03 13:28:07 WARNING 192.168.1.113 user_marc Quota de stockage personnel à 85 %
+2026-11-03 13:28:08 INFO 192.168.1.114 user_nina Ouverture du fichier projet_302.docx
+2026-11-03 13:28:33 INFO 192.168.1.112 user_lea Requête API GET /api/v1/commandes
+2026-11-03 13:28:51 INFO 192.168.1.124 user_zoe Mise à jour du ticket #325
+2026-11-03 13:28:52 INFO 192.168.1.115 user_omar Envoi d'un e-mail interne
+2026-11-03 13:28:58 INFO 192.168.1.116 user_paul Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:29:17 INFO 192.168.1.121 user_ugo Ouverture du fichier projet_153.docx
+2026-11-03 13:29:22 INFO 192.168.1.117 user_quentin Envoi d'un e-mail interne
+2026-11-03 13:29:34 INFO 192.168.1.122 user_victor Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:29:48 INFO 192.168.1.110 user_julien Requête API GET /api/v1/commandes
+2026-11-03 13:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 13:30:39 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=371
+2026-11-03 13:32:10 INFO 192.168.1.123 user_yasmine Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:32:23 INFO 192.168.1.118 user_rose Envoi d'un e-mail interne
+2026-11-03 13:33:04 INFO 192.168.1.103 user_claire Requête API GET /api/v1/commandes
+2026-11-03 13:33:12 INFO 192.168.1.119 user_sami Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:34:14 INFO 192.168.1.106 user_fatou Ouverture du fichier projet_439.docx
+2026-11-03 13:34:47 INFO 192.168.1.113 user_marc Envoi d'un e-mail interne
+2026-11-03 13:35:15 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=258
+2026-11-03 13:36:02 INFO 192.168.1.102 user_bob Requête API GET /api/v1/commandes
+2026-11-03 13:36:29 INFO 192.168.1.10 user_admin Consultation du tableau de bord
+2026-11-03 13:37:42 INFO 192.168.1.110 user_julien Envoi d'un e-mail interne
+2026-11-03 13:38:13 INFO 192.168.1.101 user_alice Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:38:20 INFO 192.168.1.109 user_ines Envoi d'un e-mail interne
+2026-11-03 13:38:32 INFO 192.168.1.116 user_paul Envoi d'un e-mail interne
+2026-11-03 13:38:34 INFO 192.168.1.120 user_theo Ouverture du fichier projet_513.docx
+2026-11-03 13:39:11 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=97
+2026-11-03 13:40:33 INFO 192.168.1.119 user_sami Envoi d'un e-mail interne
+2026-11-03 13:40:57 INFO 192.168.1.60 user_john Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:41:23 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 13:41:40 INFO 192.168.1.106 user_fatou Envoi d'un e-mail interne
+2026-11-03 13:41:55 INFO 192.168.1.111 user_karim Envoi d'un e-mail interne
+2026-11-03 13:41:58 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=201
+2026-11-03 13:42:21 INFO 192.168.1.104 user_david Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:42:40 INFO 192.168.1.108 user_hugo Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:42:48 INFO 192.168.1.112 user_lea Envoi d'un e-mail interne
+2026-11-03 13:42:49 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 13:43:08 INFO 192.168.1.105 user_emma Mise à jour du ticket #962
+2026-11-03 13:43:23 INFO 192.168.1.114 user_nina Requête API GET /api/v1/commandes
+2026-11-03 13:44:31 INFO 192.168.1.118 user_rose Consultation du tableau de bord
+2026-11-03 13:44:35 INFO 192.168.1.110 user_julien Mise à jour du ticket #924
+2026-11-03 13:45:05 INFO 192.168.1.113 user_marc Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:45:15 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=134
+2026-11-03 13:46:21 INFO 192.168.1.120 user_theo Envoi d'un e-mail interne
+2026-11-03 13:46:45 INFO 192.168.1.121 user_ugo Requête API GET /api/v1/commandes
+2026-11-03 13:46:57 INFO 192.168.1.123 user_yasmine Ouverture du fichier projet_843.docx
+2026-11-03 13:47:03 INFO 192.168.1.60 user_john Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:48:48 INFO 192.168.1.10 user_admin Envoi d'un e-mail interne
+2026-11-03 13:49:02 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=266
+2026-11-03 13:49:50 INFO 192.168.1.124 user_zoe Consultation du tableau de bord
+2026-11-03 13:51:12 INFO 192.168.1.113 user_marc Mise à jour du ticket #774
+2026-11-03 13:51:14 INFO 192.168.1.106 user_fatou Ouverture du fichier projet_569.docx
+2026-11-03 13:52:18 INFO 192.168.1.109 user_ines Mise à jour du ticket #200
+2026-11-03 13:52:39 INFO 192.168.1.121 user_ugo Envoi d'un e-mail interne
+2026-11-03 13:52:46 INFO 192.168.1.108 user_hugo Téléchargement du fichier rapport_q3.pdf
+2026-11-03 13:53:15 INFO 192.168.1.60 user_john Consultation du tableau de bord
+2026-11-03 13:53:27 INFO 192.168.1.115 user_omar Ouverture du fichier projet_373.docx
+2026-11-03 13:53:28 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=35
+2026-11-03 13:53:48 INFO 192.168.1.114 user_nina Requête API GET /api/v1/commandes
+2026-11-03 13:54:16 INFO 192.168.1.119 user_sami Requête API GET /api/v1/commandes
+2026-11-03 13:54:31 INFO 192.168.1.105 user_emma Consultation du tableau de bord
+2026-11-03 13:56:08 INFO 192.168.1.101 user_alice Requête API GET /api/v1/commandes
+2026-11-03 13:56:40 INFO 192.168.1.110 user_julien Envoi d'un e-mail interne
+2026-11-03 13:58:03 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=232
+2026-11-03 13:58:21 INFO 192.168.1.111 user_karim Envoi d'un e-mail interne
+2026-11-03 13:58:46 INFO 192.168.1.113 user_marc Envoi d'un e-mail interne
+2026-11-03 13:59:25 WARNING 192.168.1.104 user_david Session expirée, reconnexion demandée
+2026-11-03 13:59:38 INFO 192.168.1.112 user_lea Ouverture du fichier projet_986.docx
+2026-11-03 14:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+2026-11-03 14:00:08 INFO 192.168.1.108 user_hugo Ouverture du fichier projet_653.docx
+2026-11-03 14:01:13 INFO 192.168.1.101 user_alice Ouverture du fichier projet_697.docx
+2026-11-03 14:01:13 INFO 192.168.1.118 user_rose Ouverture du fichier projet_822.docx
+2026-11-03 14:01:39 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=267
+2026-11-03 14:02:00 INFO 192.168.1.109 user_ines Ouverture du fichier projet_182.docx
+2026-11-03 14:03:09 WARNING 192.168.1.120 user_theo Session expirée, reconnexion demandée
+2026-11-03 14:03:12 INFO 192.168.1.105 user_emma Envoi d'un e-mail interne
+2026-11-03 14:04:12 INFO 192.168.1.123 user_yasmine Requête API GET /api/v1/commandes
+2026-11-03 14:05:00 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=209
+2026-11-03 14:05:27 INFO 192.168.1.113 user_marc Requête API GET /api/v1/commandes
+2026-11-03 14:05:50 INFO 192.168.1.110 user_julien Consultation du tableau de bord
+2026-11-03 14:07:02 INFO 192.168.1.106 user_fatou Envoi d'un e-mail interne
+2026-11-03 14:07:09 INFO 192.168.1.118 user_rose Envoi d'un e-mail interne
+2026-11-03 14:08:23 INFO 192.168.1.104 user_david Envoi d'un e-mail interne
+2026-11-03 14:08:41 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=22
+2026-11-03 14:09:21 INFO 192.168.1.115 user_omar Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:09:25 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 14:09:55 INFO 192.168.1.121 user_ugo Envoi d'un e-mail interne
+2026-11-03 14:10:20 INFO 192.168.1.60 user_john Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:11:07 INFO 192.168.1.123 user_yasmine Consultation du tableau de bord
+2026-11-03 14:12:02 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=72
+2026-11-03 14:13:42 INFO 192.168.1.113 user_marc Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:14:35 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=37
+2026-11-03 14:16:01 INFO 192.168.1.101 user_alice Mise à jour du ticket #981
+2026-11-03 14:16:22 INFO 192.168.1.118 user_rose Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:16:57 INFO 192.168.1.108 user_hugo Ouverture du fichier projet_568.docx
+2026-11-03 14:17:04 INFO 192.168.1.109 user_ines Consultation du tableau de bord
+2026-11-03 14:17:09 INFO 192.168.1.115 user_omar Requête API GET /api/v1/commandes
+2026-11-03 14:19:14 INFO 192.168.1.104 user_david Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:19:30 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=45
+2026-11-03 14:21:24 INFO 192.168.1.106 user_fatou Requête API GET /api/v1/commandes
+2026-11-03 14:22:58 INFO 192.168.1.115 user_omar Consultation du tableau de bord
+2026-11-03 14:23:39 INFO 192.168.1.110 user_julien Mise à jour du ticket #637
+2026-11-03 14:23:53 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=88
+2026-11-03 14:24:30 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 14:24:49 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 14:25:49 INFO 192.168.1.123 user_yasmine Envoi d'un e-mail interne
+2026-11-03 14:26:58 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=316
+2026-11-03 14:26:59 INFO 192.168.1.113 user_marc Ouverture du fichier projet_285.docx
+2026-11-03 14:27:17 INFO 192.168.1.121 user_ugo Requête API GET /api/v1/commandes
+2026-11-03 14:29:24 INFO 192.168.1.101 user_alice Requête API GET /api/v1/commandes
+2026-11-03 14:29:41 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=105
+2026-11-03 14:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 14:30:21 INFO 192.168.1.104 user_david Envoi d'un e-mail interne
+2026-11-03 14:31:12 INFO 192.168.1.118 user_rose Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:33:11 INFO 192.168.1.110 user_julien Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:33:23 INFO 192.168.1.106 user_fatou Ouverture du fichier projet_795.docx
+2026-11-03 14:33:33 INFO 192.168.1.111 user_karim Consultation du tableau de bord
+2026-11-03 14:33:34 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=234
+2026-11-03 14:34:06 INFO 192.168.1.113 user_marc Consultation du tableau de bord
+2026-11-03 14:35:00 INFO 192.168.1.115 user_omar Mise à jour du ticket #551
+2026-11-03 14:37:31 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=17
+2026-11-03 14:39:20 INFO 192.168.1.123 user_yasmine Envoi d'un e-mail interne
+2026-11-03 14:40:43 INFO 192.168.1.118 user_rose Requête API GET /api/v1/commandes
+2026-11-03 14:41:21 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=272
+2026-11-03 14:41:38 INFO 192.168.1.113 user_marc Envoi d'un e-mail interne
+2026-11-03 14:42:32 INFO 192.168.1.110 user_julien Consultation du tableau de bord
+2026-11-03 14:42:38 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 14:42:43 INFO 192.168.1.111 user_karim Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:43:42 INFO 192.168.1.101 user_alice Consultation du tableau de bord
+2026-11-03 14:44:01 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=244
+2026-11-03 14:45:19 INFO 192.168.1.121 user_ugo Envoi d'un e-mail interne
+2026-11-03 14:45:56 INFO 192.168.1.118 user_rose Requête API GET /api/v1/commandes
+ERROR
+2026-11-03 14:48:19 INFO 192.168.1.113 user_marc Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:48:36 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=240
+2026-11-03 14:50:56 INFO 192.168.1.101 user_alice Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:51:28 INFO 192.168.1.106 user_fatou Téléchargement du fichier rapport_q3.pdf
+2026-11-03 14:52:25 INFO 192.168.1.121 user_ugo Consultation du tableau de bord
+2026-11-03 14:53:15 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=173
+2026-11-03 14:54:41 INFO 192.168.1.108 user_hugo Requête API GET /api/v1/commandes
+2026-11-03 14:57:02 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=181
+2026-11-03 15:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+2026-11-03 15:00:35 INFO 192.168.1.118 user_rose Téléchargement du fichier rapport_q3.pdf
+2026-11-03 15:01:33 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=301
+2026-11-03 15:04:25 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=16
+2026-11-03 15:07:16 INFO 192.168.1.106 user_fatou Téléchargement du fichier rapport_q3.pdf
+2026-11-03 15:07:23 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=198
+2026-11-03 15:07:45 INFO 192.168.1.101 user_alice Envoi d'un e-mail interne
+2026-11-03 15:09:00 INFO 192.168.1.108 user_hugo Téléchargement du fichier rapport_q3.pdf
+2026-11-03 15:12:22 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=295
+2026-11-03 15:13:47 INFO 192.168.1.118 user_rose Ouverture du fichier projet_630.docx
+2026-11-03 15:15:37 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=313
+2026-11-03 15:17:46 INFO 192.168.1.108 user_hugo Envoi d'un e-mail interne
+2026-11-03 15:19:01 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=379
+2026-11-03 15:19:52 INFO 192.168.1.101 user_alice Requête API GET /api/v1/commandes
+2026-11-03 15:20:07 INFO
+2026-11-03 15:23:46 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=98
+2026-11-03 15:24:20 INFO 192.168.1.108 user_hugo Envoi d'un e-mail interne
+2026-11-03 15:25:18 INFO 192.168.1.106 user_fatou Envoi d'un e-mail interne
+2026-11-03 15:26:51 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=229
+2026-11-03 15:29:43 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=247
+2026-11-03 15:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 15:31:35 INFO 192.168.1.118 user_rose Requête API GET /api/v1/commandes
+2026-11-03 15:33:24 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=161
+2026-11-03 15:34:52 INFO 192.168.1.101 user_alice Ouverture du fichier projet_521.docx
+2026-11-03 15:36:16 INFO 192.168.1.108 user_hugo Consultation du tableau de bord
+2026-11-03 15:36:25 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=375
+2026-11-03 15:40:05 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=109
+2026-11-03 15:43:56 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=62
+2026-11-03 15:46:56 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=167
+2026-11-03 15:51:53 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=107
+2026-11-03 15:56:30 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=326
+2026-11-03 16:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+2026-11-03 16:01:11 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=232
+2026-11-03 16:04:29 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=207
+2026-11-03 16:06:00 WARNING 192.168.1.113 user_marc Tentative d'accès non autorisé au dossier /rh/salaires
+2026-11-03 16:08:42 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=247
+2026-11-03 16:11:00 WARNING 192.168.1.113 user_marc Tentative d'accès non autorisé au dossier /rh/contrats
+2026-11-03 16:12:30 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=248
+2026-11-03 16:15:00 WARNING 192.168.1.113 user_marc Tentative d'accès non autorisé au dossier /direction/budget_2027
+2026-11-03 16:15:19 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=158
+2026-11-03 16:19:48 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=101
+2026-11-03 16:21:00 WARNING 192.168.1.113 user_marc Tentative d'accès non autorisé au dossier /rh/evaluations
+2026-11-03 16:21:39 WARNING 192.168.1.113 user_marc Copie vers clé USB : archive_1.zip (450 Mo)
+2026-11-03 16:22:26 WARNING 192.168.1.113 user_marc Copie vers clé USB : archive_2.zip (450 Mo)
+2026-11-03 16:22:47 WARNING 192.168.1.113 user_marc Copie vers clé USB : archive_3.zip (450 Mo)
+2026-11-03 16:22:53 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=115
+2026-11-03 16:23:27 WARNING 192.168.1.113 user_marc Copie vers clé USB : archive_4.zip (450 Mo)
+2026-11-03 16:24:09 WARNING 192.168.1.113 user_marc Copie vers clé USB : archive_5.zip (450 Mo)
+2026-11-03 16:25:46 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=85
+2026-11-03 16:29:25 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=190
+2026-11-03 16:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 16:32:29 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=393
+2026-11-03 16:37:19 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=250
+2026-11-03 16:41:51 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=59
+2026-11-03 16:45:18 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=89
+2026-11-03 16:49:42 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=139
+2026-11-03 16:53:16 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=7
+2026-11-03 16:57:01 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=115
+2026-11-03 16:59:41 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=293
+2026-11-03 17:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+2026-11-03 17:03:57 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=143
+2026-11-03 17:07:11 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=267
+2026-11-03 17:10:21 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=159
+2026-11-03 17:13:43 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=63
+2026-11-03 17:17:29 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=109
+2026-11-03 17:20:49 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=173
+2026-11-03 17:25:46 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=48
+2026-11-03 17:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 17:30:27 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=391
+2026-11-03 17:33:49 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=261
+2026-11-03 17:36:44 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=327
+2026-11-03 17:40:12 ERROR 10.0.1.6 svc_monitor Erreur de lecture sur /dev/sda1
+2026-11-03 17:40:28 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=357
+2026-11-03 17:41:03 CRITICAL 10.0.1.6 svc_monitor Disque /dev/sda1 hors service, bascule sur le RAID
+2026-11-03 17:44:23 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=243
+2026-11-03 17:48:05 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=386
+2026-11-03 17:51:49 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=38
+2026-11-03 17:55:40 INFO 10.0.1.6 svc_monitor Reconstruction du RAID terminée
+2026-11-03 17:55:42 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=275
+2026-11-03 17:59:49 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=203
+2026-11-03 18:00:05 INFO 10.0.1.5 svc_backup Sauvegarde incrémentale terminée
+?? donnée_binaire ??
+2026-11-03 18:02:47 INFO 192.168.1.118 user_rose Déconnexion
+2026-11-03 18:03:02 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=334
+2026-11-03 18:07:32 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=39
+2026-11-03 18:07:40 INFO 192.168.1.101 user_alice Déconnexion
+2026-11-03 18:08:06 INFO 192.168.1.106 user_fatou Déconnexion
+2026-11-03 18:09:33 INFO 192.168.1.102 user_bob Déconnexion
+2026-11-03 18:09:50 INFO 192.168.1.116 user_paul Déconnexion
+2026-11-03 18:10:36 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=187
+2026-11-03 18:13:19 INFO 192.168.1.117 user_quentin Déconnexion
+2026-11-03 18:13:44 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=13
+2026-11-03 18:15:11 INFO 192.168.1.113 user_marc Déconnexion
+2026-11-03 18:15:40 INFO 192.168.1.122 user_victor Déconnexion
+2026-11-03 18:17:30 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=326
+2026-11-03 18:20:36 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=203
+2026-11-03 18:21:25 INFO 192.168.1.115 user_omar Déconnexion
+2026-11-03 18:22:03 INFO 192.168.1.104 user_david Déconnexion
+2026-11-03 18:23:17 INFO 192.168.1.108 user_hugo Déconnexion
+2026-11-03 18:24:40 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=36
+2026-11-03 18:27:30 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=348
+2026-11-03 18:30:00 INFO 10.0.1.6 svc_monitor Contrôle de santé des services OK
+2026-11-03 18:30:57 INFO 192.168.1.105 user_emma Déconnexion
+2026-11-03 18:31:05 INFO 192.168.1.60 user_john Déconnexion
+2026-11-03 18:31:39 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=93
+2026-11-03 18:32:02 INFO 192.168.1.109 user_ines Déconnexion
+2026-11-03 18:32:32 INFO 192.168.1.10 user_admin Déconnexion
+2026-11-03 18:35:08 INFO 192.168.1.119 user_sami Déconnexion
+2026-11-03 18:35:49 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=320
+2026-11-03 18:36:06 INFO 192.168.1.110 user_julien Déconnexion
+2026-11-03 18:38:40 INFO 192.168.1.121 user_ugo Déconnexion
+2026-11-03 18:38:55 INFO 192.168.1.120 user_theo Déconnexion
+2026-11-03 18:39:45 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=278
+2026-11-03 18:40:28 INFO 192.168.1.123 user_yasmine Déconnexion
+2026-11-03 18:40:51 INFO 192.168.1.111 user_karim Déconnexion
+2026-11-03 18:41:21 INFO 192.168.1.107 user_gabriel Déconnexion
+2026-11-03 18:42:11 INFO 192.168.1.103 user_claire Déconnexion
+2026-11-03 18:43:15 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=184
+2026-11-03 18:43:36 INFO 192.168.1.112 user_lea Déconnexion
+2026-11-03 18:46:00 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=91
+2026-11-03 18:48:08 INFO 192.168.1.114 user_nina Déconnexion
+2026-11-03 18:48:32 INFO 192.168.1.124 user_zoe Déconnexion
+2026-11-03 18:50:30 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=39
+2026-11-03 18:53:12 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=365
+2026-11-03 18:57:14 INFO 10.0.0.66 user_bot Requête API GET /api/v1/clients?page=75

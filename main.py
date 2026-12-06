@@ -8,6 +8,7 @@ Exemples :
 """
 
 import argparse
+from collections import defaultdict
 from pathlib import Path
 
 from src.ingestion import module_1
@@ -31,6 +32,7 @@ from src.regles import (
 from src.audit import audit_contexte, exporter_rapport_audit
 
 FICHIER_PAR_DEFAUT = "data/sample_logs.log"
+APERCU = 10  # nombre de lignes affichées en exemple (les fichiers peuvent être très longs)
 
 
 def titre(texte: str) -> None:
@@ -48,10 +50,16 @@ def demo_module1(fichiers_logs: list[str]) -> None:
     """Affiche les dictionnaires produits par le générateur du module 1."""
     titre("MODULE 1 - Ingestion & générateurs")
     count = 0
+    corrompues = 0
     for log in module_1(fichiers_logs):  # générateur : une ligne à la fois
         count += 1
-        print(f"#{count:<3}", log)
-    print(f"\n{count} ligne(s) lue(s) avec yield / yield from")
+        if log.get("type") == "malformed":
+            corrompues += 1
+        if count <= APERCU:
+            print(f"#{count:<4}", log)
+    if count > APERCU:
+        print(f"... ({count - APERCU} autres lignes non affichées)")
+    print(f"\n{count} ligne(s) lue(s) avec yield / yield from, dont {corrompues} corrompue(s)")
 
 
 # --------------------------------------------------------------------------
@@ -65,13 +73,20 @@ def demo_module2(fichiers_logs: list[str]) -> None:
     flux_normalise = module2(fichiers_logs)  # filter + lambda, puis map
 
     count = 0
+    par_categorie: defaultdict[str, int] = defaultdict(int)
     for log in flux_normalise:
         count += 1
-        print(f"\n--- Log #{count} ---")
-        print("Dictionnaire normalisé :", log)
-        print("Résultat match-case     :", analyser_et_router_log(log))
+        analyse = analyser_et_router_log(log)
+        par_categorie[analyse.split("]")[0] + "]"] += 1
+        if count <= APERCU:
+            print(f"\n--- Log #{count} ---")
+            print("Dictionnaire normalisé :", log)
+            print("Résultat match-case     :", analyse)
+    if count > APERCU:
+        print(f"\n... ({count - APERCU} autres logs non affichés)")
 
     print(f"\n Total de logs valides traités : {count}")
+    print(" Routage match-case :", dict(par_categorie))
 
     # Filtrage par sévérité (filter + lambda avec un prédicat paramétré)
     graves = list(filtrer_par_severite(nettoyer_flux(module_1(fichiers_logs))))
@@ -101,13 +116,16 @@ def demo_module3(fichiers_logs: list[str]) -> dict:
     """Affiche les résultats d'agrégation du module 3 et les renvoie."""
     titre("MODULE 3 - Agrégation (set, defaultdict, force brute)")
     resultat = calculer_module3(fichiers_logs)
-    print("IP en erreur            :", resultat["ips_erreur"])
+    top_utilisateurs = sorted(resultat["par_utilisateur"].items(),
+                              key=lambda kv: kv[1], reverse=True)[:5]
+    print("IP en erreur            :", sorted(resultat["ips_erreur"]))
     print("Logs par niveau         :", resultat["par_niveau"])
-    print("Logs par utilisateur    :", resultat["par_utilisateur"])
-    print("Blacklistées ET actives :", resultat["blacklist"]["intersection"])
-    print("Blacklistées inactives  :", resultat["blacklist"]["blacklist_seulement"])
+    print("Utilisateurs les + actifs:", top_utilisateurs,
+          f"(sur {len(resultat['par_utilisateur'])})")
+    print("Blacklistées ET actives :", sorted(resultat["blacklist"]["intersection"]))
+    print("Blacklistées inactives  :", sorted(resultat["blacklist"]["blacklist_seulement"]))
     print("Force brute             :", resultat["force_brute"])
-    print("Sans attaque            :", resultat["sans_attaque"])
+    print("Sans attaque            :", len(resultat["sans_attaque"]), "IP")
     return resultat
 
 
@@ -152,16 +170,19 @@ def demo_module4(fichiers_logs: list[str], resultat_m3: dict | None = None) -> d
         blacklist=blacklist,                             # <- module 3 (force_brute)
         ips_erreur=resultat_m3["ips_erreur"],            # <- module 3
         par_utilisateur=resultat_m3["par_utilisateur"],  # <- module 3
-        seuil_activite=4,
+        seuil_activite=60,
         niveaux_graves=("CRITICAL",),
-        mots_suspects=("non autorisé", "suspect"),
+        mots_suspects=("non autorisé", "suspect", "injection", "root", "usb",
+                       "export massif", "journaux d'audit"),
     )
 
     for regle in regles:
         liste = alertes.get(regle.__name__, [])
         print(f"\n[{regle.__name__}] {len(liste)} alerte(s)")
-        for alerte in liste:
+        for alerte in liste[:APERCU]:
             print("   -", alerte)
+        if len(liste) > APERCU:
+            print(f"   ... et {len(liste) - APERCU} autre(s)")
     if "erreurs_regles" in alertes:
         print("\n[erreurs_regles]", alertes["erreurs_regles"])
 

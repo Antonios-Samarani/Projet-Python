@@ -72,6 +72,24 @@ AAAA-MM-JJ HH:MM:SS NIVEAU IP UTILISATEUR message libre
 
 Une ligne qui ne respecte pas ce format est conservée comme log « corrompu » et signalée.
 
+### Jeu de données principal
+
+`data/sample_logs.log` simule une journée de travail (25 employés, des serveurs, un bot)
+dans laquelle sont cachés plusieurs comportements suspects :
+
+| Heure | Comportement | Détecté par |
+|---|---|---|
+| 08:47 | Force brute réussie sur `user_admin` depuis 185.220.101.47, puis élévation de privilèges et export de données | force brute (module 3), blacklist dynamique, succès après échec, niveau grave, mots suspects |
+| 10:15 | Force brute de 10.0.0.50 (déjà blacklistée), erreur de mot de passe de `user_bob` | force brute, blacklist, succès après échec |
+| 11:30 | Password spraying depuis 203.0.113.12 (un essai sur chaque compte) | force brute, blacklist dynamique |
+| 13:05 | Injections SQL depuis 91.240.118.172 | mots suspects |
+| toute la journée | `user_bot` (10.0.0.66, blacklistée) aspire l'API | blacklist, utilisateur hyperactif |
+| 16:00 | `user_marc` fouille les dossiers RH puis copie des archives sur clé USB | mots suspects |
+| 17:40 | Panne disque (incident réel, pas une attaque) | niveau grave |
+| dispersées | 6 lignes corrompues | log corrompu |
+
+Pour le régénérer : `python outils/generer_logs.py` (le résultat est toujours identique).
+
 ---
 
 ## Arborescence
@@ -84,8 +102,10 @@ Projet-Python/
 ├── Readme.md
 ├── .gitignore
 ├── data/
-│   ├── sample_logs.log     # jeu de test principal
-│   └── attaque_logs.log    # jeu de test avec une attaque par force brute
+│   ├── sample_logs.log     # jeu de test principal : une journée de 1 145 logs
+│   └── attaque_logs.log    # mini-scénario d'attaque (11 lignes)
+├── outils/
+│   └── generer_logs.py     # génère data/sample_logs.log
 ├── reports/                # généré à l'exécution (ignoré par Git)
 │   └── audit.json
 └── src/                    # package Python

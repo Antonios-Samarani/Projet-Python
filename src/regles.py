@@ -49,7 +49,7 @@ def regle_ip_blacklistee(log: dict, **config: Any) -> str | None:
     blacklist = config.get("blacklist", BLACKLIST)
     ip = log.get("ip")
     if ip in blacklist:
-        return f"IP blacklistée {ip} active (user={log.get('user_id')})"
+        return f"IP blacklistée {ip} active"  # une seule alerte par IP
     return None
 
 
