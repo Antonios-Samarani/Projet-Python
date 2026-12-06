@@ -9,12 +9,15 @@ système/réseau, sans jamais charger les fichiers entiers en mémoire (généra
 
 ## Installation
 
-Python **3.10 ou plus** est nécessaire (le projet a été développé avec Python 3.14).
+Python **3.12 ou plus** est nécessaire : les versions figées dans `requirements.txt`
+n'existent pas pour Python 3.11 et avant. Le projet a été développé et testé avec **Python 3.14**.
+Vérifiez votre version avec `python --version` ; si plusieurs versions sont installées sous Windows,
+utilisez `py -3.14 -m venv venv` pour choisir la bonne.
 
 **Windows (PowerShell)**
 
 ```powershell
-python -m venv venv
+py -3.14 -m venv venv
 .\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
@@ -27,6 +30,9 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
+> Si la création du venv échoue avec « Permission denied », désactivez d'abord l'ancien venv
+> (`deactivate`), supprimez le dossier `venv`, puis recommencez.
+>
 > Le pipeline (`main.py`, `src/`) n'utilise que la bibliothèque standard.
 > `requirements.txt` (généré avec `pip freeze`) contient les dépendances du rapport :
 > `matplotlib` pour les graphiques et `ipykernel` pour exécuter le notebook dans le venv.
